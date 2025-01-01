@@ -7,6 +7,8 @@
 
 # How to install an application:
 
+![image](https://github.com/user-attachments/assets/7ee5c5ca-51cc-42ce-af01-c2fef96b52c0)
+
 ***
 ***
 
