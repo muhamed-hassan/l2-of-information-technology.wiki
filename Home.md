@@ -22,7 +22,7 @@ The contents shall be explained in the native language.
   - [What is the file explorer](https://github.com/muhamed-hassan/l2-of-information-technology/wiki/Getting-started-with-windows%E2%80%90os#what-is-the-file-explorer)
   - [Resize (maximize, restore), minimize, and close windows](https://github.com/muhamed-hassan/l2-of-information-technology/wiki/Getting-started-with-windows%E2%80%90os#resize-maximize-restore-minimize-and-close-windows)
 
-* Working with applications using control panel
+* [Working with applications using control panel](https://github.com/muhamed-hassan/l2-of-information-technology/wiki/Working-with-applications-using-control-panel)
   - What is the [control panel](https://en.wikipedia.org/wiki/Control_Panel_(Windows))
   - What is an [application](https://en.wikipedia.org/wiki/Application_software)
   - How to install an application
