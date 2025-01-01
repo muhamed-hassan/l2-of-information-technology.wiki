@@ -6,3 +6,12 @@
 
 ***
 ***
+
+# Rename a folder:
+
+![image](https://github.com/user-attachments/assets/df3b2aea-943f-403d-b8d5-255627387b98)
+
+***
+***
+
+# Rename a file:
