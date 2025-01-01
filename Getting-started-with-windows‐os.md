@@ -19,7 +19,7 @@
 ***
 ***
 
-# What is the file explorer:
+# What is the [file explorer](https://en.wikipedia.org/wiki/File_Explorer):
 
 ![399428542-be256384-d330-41be-9526-2e482819ca18](https://github.com/user-attachments/assets/937100ac-0c25-48a4-861e-dd660f04d42d)
 
