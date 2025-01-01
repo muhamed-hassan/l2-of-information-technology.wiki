@@ -27,6 +27,7 @@
 
 # Check the properties of a folder:
 
+![image 6](https://github.com/user-attachments/assets/9370eea5-a464-4fa6-8bfd-e9ea679d5ca7)
 
 
 ***
