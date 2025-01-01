@@ -15,11 +15,11 @@ The contents shall be explained in the native language.
 
 # Contents:
 
-* Getting started with windows-os
-  - Exploring the desktop
-  - Exploring the taskbar
-  - Exploring the start menu
-  - Resize (maximize, restore), minimize, and close windows
+* [Getting started with windows-os](https://github.com/muhamed-hassan/l2-of-information-technology/wiki/Getting-started-with-windows%E2%80%90os)
+  - [Exploring the desktop](https://github.com/muhamed-hassan/l2-of-information-technology/wiki/Getting-started-with-windows%E2%80%90os#exploring-the-desktop)
+  - [Exploring the taskbar](https://github.com/muhamed-hassan/l2-of-information-technology/wiki/Getting-started-with-windows%E2%80%90os#exploring-the-taskbar)
+  - [Exploring the start menu](https://github.com/muhamed-hassan/l2-of-information-technology/wiki/Getting-started-with-windows%E2%80%90os#exploring-the-start-menu)
+  - [Resize (maximize, restore), minimize, and close windows](https://github.com/muhamed-hassan/l2-of-information-technology/wiki/Getting-started-with-windows%E2%80%90os#resize-maximize-restore-minimize-and-close-windows)
 
 * Working with applications using control panel
   - How to install an application
