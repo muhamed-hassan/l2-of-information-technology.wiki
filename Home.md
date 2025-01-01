@@ -9,6 +9,11 @@ The contents shall be explained in the native language.
 
 **Proper age:** 18 years
 
+**Lab capacity:** 10 students
+
+1 computer per student besides the one for demonstration with the instructor.
+
+**Class time:** 1 session of 1 hour per week
 
 ***
 ***
