@@ -33,3 +33,6 @@ The contents shall be explained in the native language.
 * Working with e-mails using Gmail
   - What is an e-mail
   - E-mail components as recipient, subject, body
+  - What is e-mail inbox
+  - How to open a received e-email
+  - How to send an e-mail
