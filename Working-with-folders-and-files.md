@@ -56,3 +56,8 @@ byte -> kilo-byte -> mega-byte -> giga-byte
 1 Kilo Byte = 1024 Bytes
 
 ```
+
+![image 8](https://github.com/user-attachments/assets/a6a86947-1c75-43ef-bc2b-a888d204f186)
+
+![image 9](https://github.com/user-attachments/assets/3418c358-ee0f-44e9-9acf-2cd252b530eb)
+
