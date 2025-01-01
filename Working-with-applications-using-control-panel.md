@@ -1,4 +1,4 @@
-![control-panel-windows-11-37336d1206ec41549e7dea1d29dbd626](https://github.com/user-attachments/assets/f2135da6-23df-4579-846a-62e207d01503)
+![image](https://github.com/user-attachments/assets/14b06771-3fae-49ec-8570-a9733db861e2)
 
 ***
 ***
