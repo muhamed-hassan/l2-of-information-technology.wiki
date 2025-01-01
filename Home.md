@@ -30,6 +30,7 @@ The contents shall be explained in the native language.
   - How to create shortcut to a folder or a file
   - How to rename a folder or a file
   - How to check the properties of a folder or a file
+  - How to measure data size on the disk
   - What is [data compression](https://en.wikipedia.org/wiki/Data_compression)
     - How to compress a folder or a file using [winrar](https://en.wikipedia.org/wiki/WinRAR)
     - How to uncompress a folder or a file using [winrar](https://en.wikipedia.org/wiki/WinRAR)
