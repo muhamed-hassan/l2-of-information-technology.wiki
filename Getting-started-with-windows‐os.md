@@ -19,9 +19,16 @@
 ***
 ***
 
-# Resize (maximize, restore), minimize, and close windows:
+# What is the file explorer:
 
-![1](https://github.com/user-attachments/assets/a8be335c-c0b5-4022-9156-6e28c2a93049)
+![399428542-be256384-d330-41be-9526-2e482819ca18](https://github.com/user-attachments/assets/937100ac-0c25-48a4-861e-dd660f04d42d)
+
+![Untitledc](https://github.com/user-attachments/assets/d4a67486-5251-4289-bb93-c282fc591253)
+
+***
+***
+
+# Resize (maximize, restore), minimize, and close windows:
 
 ![2](https://github.com/user-attachments/assets/f557e8d9-8a0b-443c-ac00-4de1b4d86b63)
 
