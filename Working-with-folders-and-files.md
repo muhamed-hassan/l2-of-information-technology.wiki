@@ -27,11 +27,13 @@
 
 # Check the properties of a folder:
 
-![image 4](https://github.com/user-attachments/assets/10456c39-dac3-4ff7-80cb-b5a431f23e9b)
-
 
 
 ***
 ***
 
 # Check the properties of a file:
+
+![image 4](https://github.com/user-attachments/assets/10456c39-dac3-4ff7-80cb-b5a431f23e9b)
+
+![image 5](https://github.com/user-attachments/assets/674a0315-dac9-4f3b-b7d0-2969e159f144)
