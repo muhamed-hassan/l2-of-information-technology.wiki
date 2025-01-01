@@ -28,7 +28,7 @@ The contents shall be explained in the native language.
   - [How to install an application](https://github.com/muhamed-hassan/l2-of-information-technology/wiki/Working-with-applications-using-control-panel#how-to-install-an-application)
   - [How to uninstall an application](https://github.com/muhamed-hassan/l2-of-information-technology/wiki/Working-with-applications-using-control-panel#how-to-uninstall-an-application)
 
-* Working with folders and files
+* [Working with folders and files](https://github.com/muhamed-hassan/l2-of-information-technology/wiki/Working-with-folders-and-files)
   - [How to create shortcut to a folder or a file](https://github.com/muhamed-hassan/l2-of-information-technology/wiki/Working-with-folders-and-files#create-a-shortcut-to-a-folder-or-a-file)
   - How to rename a [folder](https://github.com/muhamed-hassan/l2-of-information-technology/wiki/Working-with-folders-and-files#rename-a-folder) or a [file](https://github.com/muhamed-hassan/l2-of-information-technology/wiki/Working-with-folders-and-files#rename-a-file)
   - How to check the properties of a folder or a file
