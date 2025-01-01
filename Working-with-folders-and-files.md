@@ -39,3 +39,20 @@
 ![image 4](https://github.com/user-attachments/assets/10456c39-dac3-4ff7-80cb-b5a431f23e9b)
 
 ![image 5](https://github.com/user-attachments/assets/674a0315-dac9-4f3b-b7d0-2969e159f144)
+
+***
+***
+
+# How to measure data size on the disk:
+
+```
+
+byte -> kilo-byte -> mega-byte -> giga-byte
+
+1 Giga byte = 1024 Mega bytes
+
+1 Mega byte = 1024 Kilo bytes
+
+1 Kilo Byte = 1024 Bytes
+
+```
