@@ -1,0 +1,35 @@
+![efd455bde04e58ba1dccd2c4cc18837a](https://github.com/user-attachments/assets/1f4a4e88-9128-420f-b351-9095d3de168f)
+
+***
+***
+
+**Prerequisite:** [Passing L1 ✅](https://github.com/muhamed-hassan/necessary-information-technology-to-kids)
+
+The contents shall be explained in the native language.
+
+**Proper age:** 18 years
+
+
+***
+***
+
+# Contents:
+
+* Getting started with windows-os
+  - Exploring the desktop
+  - Exploring the taskbar
+  - Exploring the start menu
+  - Resize (maximize, restore), minimize, and close windows
+
+* Working with applications using control panel
+  - How to install an application
+  - How to uninstall an application
+
+* Working with folders and files
+  - How to create shortcut to a folder or a file
+  - How to rename a folder or a file
+  - How to check the properties of a folder or a file
+
+* Working with e-mails using Gmail
+  - What is an e-mail
+  - E-mail components as recipient, subject, body
