@@ -14,6 +14,8 @@
 
 # Exploring the [start menu](https://en.wikipedia.org/wiki/Start_menu):
 
+![Desktop-computer-Windows-10-Pro-1 (2)](https://github.com/user-attachments/assets/ae79346d-f8d6-4a46-bc7f-3a5aef4cc561)
+
 ***
 ***
 
