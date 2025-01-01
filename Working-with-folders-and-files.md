@@ -19,3 +19,5 @@
 # Rename a file:
 
 ![image 2](https://github.com/user-attachments/assets/c1ac1436-755d-4d04-a3fd-90cd7eba0061)
+
+![image 3](https://github.com/user-attachments/assets/ab25cacd-f2b1-42f9-9686-999736ff6f97)
