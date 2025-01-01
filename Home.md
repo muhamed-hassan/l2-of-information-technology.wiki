@@ -25,8 +25,8 @@ The contents shall be explained in the native language.
 * [Working with applications using control panel](https://github.com/muhamed-hassan/l2-of-information-technology/wiki/Working-with-applications-using-control-panel)
   - What is the [control panel](https://en.wikipedia.org/wiki/Control_Panel_(Windows))
   - What is an [application](https://en.wikipedia.org/wiki/Application_software)
-  - How to install an application
-  - How to uninstall an application
+  - [How to install an application](https://github.com/muhamed-hassan/l2-of-information-technology/wiki/Working-with-applications-using-control-panel#how-to-install-an-application)
+  - [How to uninstall an application](https://github.com/muhamed-hassan/l2-of-information-technology/wiki/Working-with-applications-using-control-panel#how-to-uninstall-an-application)
 
 * Working with folders and files
   - How to create shortcut to a folder or a file
