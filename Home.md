@@ -29,7 +29,7 @@ The contents shall be explained in the native language.
   - [How to uninstall an application](https://github.com/muhamed-hassan/l2-of-information-technology/wiki/Working-with-applications-using-control-panel#how-to-uninstall-an-application)
 
 * Working with folders and files
-  - How to create shortcut to a folder or a file
+  - [How to create shortcut to a folder or a file](https://github.com/muhamed-hassan/l2-of-information-technology/wiki/Working-with-folders-and-files#create-a-shortcut-to-a-folder-or-a-file)
   - How to rename a folder or a file
   - How to check the properties of a folder or a file
   - How to measure data size on the disk
