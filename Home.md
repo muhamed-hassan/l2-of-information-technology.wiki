@@ -23,6 +23,8 @@ The contents shall be explained in the native language.
   - [Resize (maximize, restore), minimize, and close windows](https://github.com/muhamed-hassan/l2-of-information-technology/wiki/Getting-started-with-windows%E2%80%90os#resize-maximize-restore-minimize-and-close-windows)
 
 * Working with applications using control panel
+  - What is the [control panel](https://en.wikipedia.org/wiki/Control_Panel_(Windows))
+  - What is an [application](https://en.wikipedia.org/wiki/Application_software)
   - How to install an application
   - How to uninstall an application
 
