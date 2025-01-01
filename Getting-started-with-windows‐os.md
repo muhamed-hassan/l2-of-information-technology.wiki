@@ -20,3 +20,10 @@
 ***
 
 # Resize (maximize, restore), minimize, and close windows:
+
+![1](https://github.com/user-attachments/assets/a8be335c-c0b5-4022-9156-6e28c2a93049)
+
+![2](https://github.com/user-attachments/assets/f557e8d9-8a0b-443c-ac00-4de1b4d86b63)
+
+![3](https://github.com/user-attachments/assets/70c8c535-c683-4ced-9a16-362f260efeeb)
+
