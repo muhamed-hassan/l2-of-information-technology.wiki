@@ -61,3 +61,14 @@ byte -> kilo-byte -> mega-byte -> giga-byte
 
 ![image 9](https://github.com/user-attachments/assets/3418c358-ee0f-44e9-9acf-2cd252b530eb)
 
+***
+***
+
+# Compress (archive) a folder:
+
+![1 How to compress a folder](https://github.com/user-attachments/assets/ef3ec46c-a7f5-4047-af4d-a09a2ff5a12d)
+
+![2 How to compress a folder](https://github.com/user-attachments/assets/46c5df97-7e53-4520-aa0f-6c110741e7ee)
+
+![3 How to compress a folder](https://github.com/user-attachments/assets/1b1caa53-5c75-4bc9-9c3a-4ef3d7631107)
+
