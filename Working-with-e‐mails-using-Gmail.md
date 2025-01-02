@@ -15,3 +15,7 @@ It's a place to hold your incoming emails from others.
 
 ***
 ***
+
+# Open a received e-email:
+
+![image 1](https://github.com/user-attachments/assets/9ca9b741-a053-4915-8129-cc7d51022aed)
