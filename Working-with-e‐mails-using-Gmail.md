@@ -6,3 +6,7 @@
 
 ***
 ***
+
+# E-mail inbox:
+
+It's a place to hold your incoming emails from others.
