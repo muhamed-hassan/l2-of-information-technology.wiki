@@ -39,8 +39,8 @@ The contents shall be explained in the native language.
   - How to check the properties of a [folder](https://github.com/muhamed-hassan/l2-of-information-technology/wiki/Working-with-folders-and-files#check-the-properties-of-a-folder) or a [file](https://github.com/muhamed-hassan/l2-of-information-technology/wiki/Working-with-folders-and-files#check-the-properties-of-a-file)
   - [How to measure data size on the disk](https://github.com/muhamed-hassan/l2-of-information-technology/wiki/Working-with-folders-and-files#how-to-measure-data-size-on-the-disk)
   - What is [data compression](https://en.wikipedia.org/wiki/Data_compression)
-    - How to compress a folder or a file using [winrar](https://en.wikipedia.org/wiki/WinRAR)
-    - How to uncompress a folder or a file using [winrar](https://en.wikipedia.org/wiki/WinRAR)
+    - How to compress (archive) a folder or a file using [winrar](https://en.wikipedia.org/wiki/WinRAR)
+    - How to uncompress (unarchive) a folder or a file using [winrar](https://en.wikipedia.org/wiki/WinRAR)
 
 * Working with e-mails using Gmail
   - What is an e-mail
