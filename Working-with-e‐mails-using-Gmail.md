@@ -10,3 +10,8 @@
 # E-mail inbox:
 
 It's a place to hold your incoming emails from others.
+
+![image](https://github.com/user-attachments/assets/976d317d-1788-4a86-b279-6a71315c623e)
+
+***
+***
