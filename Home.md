@@ -48,3 +48,4 @@ The contents shall be explained in the native language.
   - What is e-mail inbox
   - How to open a received e-email
   - How to send an e-mail
+  - [Example on life usage](https://github.com/muhamed-hassan/safe_planet/wiki/Email-Writing)
