@@ -11,6 +11,8 @@
 
 Press **Compose** button to get the dialog of writing a new email as below.
 
+![image 4](https://github.com/user-attachments/assets/05f0ae94-eacb-4adc-958a-8633b4c19908)
+
 ![image 3](https://github.com/user-attachments/assets/6f0958d6-1878-466a-9d49-13894cd01b9e)
 
 ***
