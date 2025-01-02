@@ -1,3 +1,5 @@
+# How to open the [control panel](https://en.wikipedia.org/wiki/Control_Panel_(Windows)):
+
 Open the **Start menu** `->` Start typing **Control panel** `->` Click on **Control panel** icon
 
 ![1 how to open control panel](https://github.com/user-attachments/assets/c9cd6461-d8d0-4f04-98d4-e8a961b85ee4)
