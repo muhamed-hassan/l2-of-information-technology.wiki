@@ -72,3 +72,13 @@ byte -> kilo-byte -> mega-byte -> giga-byte
 
 ![3 How to compress a folder](https://github.com/user-attachments/assets/1b1caa53-5c75-4bc9-9c3a-4ef3d7631107)
 
+***
+***
+
+# Uncompress (unarchive) a folder:
+
+![1 How to uncompress a folder](https://github.com/user-attachments/assets/b03909c2-2db3-4870-a4aa-6977df72b604)
+
+![2 How to uncompress a folder](https://github.com/user-attachments/assets/a0aa4209-bb40-4aed-9cdc-e3db06c22263)
+
+![3 How to uncompress a folder](https://github.com/user-attachments/assets/952847cc-841d-4a7d-8bc7-0b4584b203fb)
