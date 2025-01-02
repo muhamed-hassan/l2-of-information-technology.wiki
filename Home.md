@@ -42,10 +42,10 @@ The contents shall be explained in the native language.
     - How to compress (archive) a [folder](https://github.com/muhamed-hassan/l2-of-information-technology/wiki/Working-with-folders-and-files#compress-archive-a-folder) or a [file](https://github.com/muhamed-hassan/l2-of-information-technology/wiki/Working-with-folders-and-files#compress-archive-a-file) using [winrar](https://en.wikipedia.org/wiki/WinRAR)
     - How to uncompress (unarchive) a [folder](https://github.com/muhamed-hassan/l2-of-information-technology/wiki/Working-with-folders-and-files#uncompress-unarchive-a-folder) or a [file](https://github.com/muhamed-hassan/l2-of-information-technology/wiki/Working-with-folders-and-files#uncompress-unarchive-a-file) using [winrar](https://en.wikipedia.org/wiki/WinRAR)
 
-* Working with e-mails using [Gmail](https://en.wikipedia.org/wiki/Gmail)
+* [Working with e-mails using Gmail](https://github.com/muhamed-hassan/l2-of-information-technology/wiki/Working-with-e%E2%80%90mails-using-Gmail)
   - [What is an e-mail](https://en.wikipedia.org/wiki/Email)
   - [E-mail components as recipient, subject, body, ... etc](https://github.com/muhamed-hassan/l2-of-information-technology/wiki/Working-with-e%E2%80%90mails-using-Gmail#e-mail-components)
-  - What is e-mail inbox
+  - [What is e-mail inbox](https://github.com/muhamed-hassan/l2-of-information-technology/wiki/Working-with-e%E2%80%90mails-using-Gmail#e-mail-inbox)
   - How to open a received e-email
   - How to send an e-mail
   - [Example on life usage](https://github.com/muhamed-hassan/safe_planet/wiki/Email-Writing)
