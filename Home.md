@@ -45,8 +45,8 @@ The contents shall be explained in the native language.
 * [Working with e-mails using Gmail](https://github.com/muhamed-hassan/l2-of-information-technology/wiki/Working-with-e%E2%80%90mails-using-Gmail)
   - [What is an e-mail](https://en.wikipedia.org/wiki/Email)
   - [E-mail components as recipient, subject, body, ... etc](https://github.com/muhamed-hassan/l2-of-information-technology/wiki/Working-with-e%E2%80%90mails-using-Gmail#e-mail-components)
-  - How to write a new email
+  - [How to write a new email](https://github.com/muhamed-hassan/l2-of-information-technology/wiki/Working-with-e%E2%80%90mails-using-Gmail#write-a-new-email)
   - [What is e-mail inbox](https://github.com/muhamed-hassan/l2-of-information-technology/wiki/Working-with-e%E2%80%90mails-using-Gmail#e-mail-inbox)
   - [How to open a received e-email](https://github.com/muhamed-hassan/l2-of-information-technology/wiki/Working-with-e%E2%80%90mails-using-Gmail#open-a-received-e-email)
-  - How to send an e-mail
+  - [How to send an e-mail](https://github.com/muhamed-hassan/l2-of-information-technology/wiki/Working-with-e%E2%80%90mails-using-Gmail#send-an-e-mail)
   - [Example on life usage](https://github.com/muhamed-hassan/safe_planet/wiki/Email-Writing)
