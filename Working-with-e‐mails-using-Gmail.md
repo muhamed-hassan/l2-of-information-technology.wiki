@@ -7,6 +7,15 @@
 ***
 ***
 
+# Write a new email:
+
+Press **Compose** button to get the dialog of writing a new email as below.
+
+
+
+***
+***
+
 # E-mail inbox:
 
 It's a place to hold your incoming emails from others.
@@ -19,3 +28,10 @@ It's a place to hold your incoming emails from others.
 # Open a received e-email:
 
 ![image 1](https://github.com/user-attachments/assets/9ca9b741-a053-4915-8129-cc7d51022aed)
+
+***
+***
+
+# Send an e-mail:
+
+![image 2](https://github.com/user-attachments/assets/fe159e65-4b93-407e-92dc-320665255037)
