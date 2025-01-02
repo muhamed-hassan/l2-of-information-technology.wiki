@@ -44,7 +44,7 @@ The contents shall be explained in the native language.
 
 * Working with e-mails using [Gmail](https://en.wikipedia.org/wiki/Gmail)
   - [What is an e-mail](https://en.wikipedia.org/wiki/Email)
-  - E-mail components as recipient, subject, body, ... etc
+  - [E-mail components as recipient, subject, body, ... etc](https://github.com/muhamed-hassan/l2-of-information-technology/wiki/Working-with-e%E2%80%90mails-using-Gmail#e-mail-components)
   - What is e-mail inbox
   - How to open a received e-email
   - How to send an e-mail
