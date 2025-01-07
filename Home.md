@@ -50,3 +50,9 @@ The contents shall be explained in the native language.
   - [How to open a received e-email](https://github.com/muhamed-hassan/l2-of-information-technology/wiki/Working-with-e%E2%80%90mails-using-Gmail#open-a-received-e-email)
   - [How to send an e-mail](https://github.com/muhamed-hassan/l2-of-information-technology/wiki/Working-with-e%E2%80%90mails-using-Gmail#send-an-e-mail)
   - [Example on life usage](https://github.com/muhamed-hassan/safe_planet/wiki/Email-Writing)
+
+***
+***
+
+![history-of-christmas](https://github.com/user-attachments/assets/dca9e453-e598-4f4a-8cdc-f5ad9eab3762)
+
