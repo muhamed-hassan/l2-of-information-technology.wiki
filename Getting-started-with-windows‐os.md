@@ -45,6 +45,11 @@ You should prevent anyone during your absence from looking into your screen, or 
 
 When you lock your computer's screen, you'll be redirected to the login screen.
 
+Finally, when you return back, you shall re-login to the computer using your credentials:
+  - directly if the screen is not turned off
+  - shaking the mouse if the screen is turned off
+  - pressing on the **power-button** if the computer went into **sleep-mode**
+
 ![Lock the screen](https://github.com/user-attachments/assets/4aa8d601-d461-4f6d-99d1-fcae6de6a4b5)
 
 
