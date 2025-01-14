@@ -34,3 +34,14 @@
 
 ![3](https://github.com/user-attachments/assets/70c8c535-c683-4ced-9a16-362f260efeeb)
 
+***
+***
+
+# How to lock your computer's screen:
+
+If you're in a work environment, then you shall lock your computer's screen before leaving the desk for any purposes like going to bathroom for instance.
+
+You should prevent anyone during your absence from looking into your screen, or doing undesirable action using your credentials (given username/password), ... etc.
+
+When you lock your computer's screen, you'll be redirected to the login screen.
+
