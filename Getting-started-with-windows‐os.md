@@ -41,7 +41,7 @@
 
 If you're in a work environment, then you shall lock your computer's screen before leaving the desk for any purposes like going to bathroom for instance.
 
-You should prevent anyone during your absence from looking into your screen, or doing undesirable action using your credentials (given username/password), ... etc.
+You should prevent anyone during your absence from looking into your screen, or doing undesirable action using your credentials (given username/password) AKA unauthorized access impersonating your identity, ... etc.
 
 When you lock your computer's screen, you'll be redirected to the login screen.
 
