@@ -26,6 +26,7 @@ The contents shall be explained in the native language.
   - [Exploring the start menu](https://github.com/muhamed-hassan/l2-of-information-technology/wiki/Getting-started-with-windows%E2%80%90os#exploring-the-start-menu)
   - [What is the file explorer](https://github.com/muhamed-hassan/l2-of-information-technology/wiki/Getting-started-with-windows%E2%80%90os#what-is-the-file-explorer)
   - [Resize (maximize, restore), minimize, and close windows](https://github.com/muhamed-hassan/l2-of-information-technology/wiki/Getting-started-with-windows%E2%80%90os#resize-maximize-restore-minimize-and-close-windows)
+  - [How to lock your computer's screen](https://github.com/muhamed-hassan/l2-of-information-technology/wiki/Getting-started-with-windows%E2%80%90os#how-to-lock-your-computers-screen)
 
 * [Working with applications using control panel](https://github.com/muhamed-hassan/l2-of-information-technology/wiki/Working-with-applications-using-control-panel)
   - [What is the control panel](https://github.com/muhamed-hassan/l2-of-information-technology/wiki/Working-with-applications-using-control-panel#how-to-open-the-control-panel)
