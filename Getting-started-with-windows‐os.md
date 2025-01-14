@@ -45,3 +45,7 @@ You should prevent anyone during your absence from looking into your screen, or 
 
 When you lock your computer's screen, you'll be redirected to the login screen.
 
+![Lock the screen](https://github.com/user-attachments/assets/4aa8d601-d461-4f6d-99d1-fcae6de6a4b5)
+
+
+
