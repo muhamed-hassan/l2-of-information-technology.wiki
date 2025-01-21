@@ -65,6 +65,8 @@ The contents shall be explained in the native language.
 
 * What is [a computer data storage](https://en.wikipedia.org/wiki/Computer_data_storage)?
 
+* [Classes of computers](https://en.wikipedia.org/wiki/Classes_of_computers)
+
 ***
 ***
 
