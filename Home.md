@@ -63,7 +63,7 @@ The contents shall be explained in the native language.
   - [Input devices](https://en.wikipedia.org/wiki/Input_device)
   - [Output devices](https://en.wikipedia.org/wiki/Output_device)
 
-* What is [computer data storage](https://en.wikipedia.org/wiki/Computer_data_storage)?
+* What is [a computer data storage](https://en.wikipedia.org/wiki/Computer_data_storage)?
 
 ***
 ***
