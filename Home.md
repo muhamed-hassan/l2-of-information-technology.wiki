@@ -15,6 +15,8 @@ The contents shall be explained in the native language.
 
 **Class time:** 1 session of 1 hour per week
 
+![389276826-5bdf0627-3e47-45d2-9b26-4f2a388989da](https://github.com/user-attachments/assets/0e3ebc07-e9de-46b4-95b8-56bb83f010ff)
+
 ***
 ***
 
