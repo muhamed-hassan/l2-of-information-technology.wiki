@@ -52,6 +52,10 @@ The contents shall be explained in the native language.
   - [How to send an e-mail](https://github.com/muhamed-hassan/l2-of-information-technology/wiki/Working-with-e%E2%80%90mails-using-Gmail#send-an-e-mail)
   - [Example on life usage](https://github.com/muhamed-hassan/safe_planet/wiki/Email-Writing)
 
+* Using scanner in action
+
+* [Using printers in action](https://github.com/muhamed-hassan/safe_planet/wiki/How-to-purchase-a-printer)
+
 ***
 ***
 
