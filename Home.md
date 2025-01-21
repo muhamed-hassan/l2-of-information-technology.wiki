@@ -24,12 +24,12 @@ The contents shall be explained in the native language.
   - [Exploring the desktop](https://github.com/muhamed-hassan/l2-of-information-technology/wiki/Getting-started-with-windows%E2%80%90os#exploring-the-desktop)
   - [Exploring the taskbar](https://github.com/muhamed-hassan/l2-of-information-technology/wiki/Getting-started-with-windows%E2%80%90os#exploring-the-taskbar)
   - [Exploring the start menu](https://github.com/muhamed-hassan/l2-of-information-technology/wiki/Getting-started-with-windows%E2%80%90os#exploring-the-start-menu)
-  - [What is the file explorer](https://github.com/muhamed-hassan/l2-of-information-technology/wiki/Getting-started-with-windows%E2%80%90os#what-is-the-file-explorer)
+  - [What is the file explorer?](https://github.com/muhamed-hassan/l2-of-information-technology/wiki/Getting-started-with-windows%E2%80%90os#what-is-the-file-explorer)
   - [Resize (maximize, restore), minimize, and close windows](https://github.com/muhamed-hassan/l2-of-information-technology/wiki/Getting-started-with-windows%E2%80%90os#resize-maximize-restore-minimize-and-close-windows)
-  - [How to lock your computer's screen](https://github.com/muhamed-hassan/l2-of-information-technology/wiki/Getting-started-with-windows%E2%80%90os#how-to-lock-your-computers-screen)
+  - [How to lock your computer's screen?](https://github.com/muhamed-hassan/l2-of-information-technology/wiki/Getting-started-with-windows%E2%80%90os#how-to-lock-your-computers-screen)
 
 * [Working with applications using control panel](https://github.com/muhamed-hassan/l2-of-information-technology/wiki/Working-with-applications-using-control-panel)
-  - [What is the control panel](https://github.com/muhamed-hassan/l2-of-information-technology/wiki/Working-with-applications-using-control-panel#how-to-open-the-control-panel)
+  - [What is the control panel?](https://github.com/muhamed-hassan/l2-of-information-technology/wiki/Working-with-applications-using-control-panel#how-to-open-the-control-panel)
   - What is an [application](https://en.wikipedia.org/wiki/Application_software)
   - [How to install an application](https://github.com/muhamed-hassan/l2-of-information-technology/wiki/Working-with-applications-using-control-panel#how-to-install-an-application)
   - [How to uninstall an application](https://github.com/muhamed-hassan/l2-of-information-technology/wiki/Working-with-applications-using-control-panel#how-to-uninstall-an-application)
@@ -53,7 +53,7 @@ The contents shall be explained in the native language.
   - [Example on life usage](https://github.com/muhamed-hassan/safe_planet/wiki/Email-Writing)
 
 * Using scanner in action
-  - What is a scanner?
+  - [What is a scanner?](https://github.com/muhamed-hassan/l2-of-information-technology/wiki/Using-scanner-in-action#what-is-a-scanner)
 
 * [Using printers in action](https://github.com/muhamed-hassan/safe_planet/wiki/How-to-purchase-a-printer)
 
