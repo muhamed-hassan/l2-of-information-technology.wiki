@@ -54,6 +54,7 @@ The contents shall be explained in the native language.
 
 * Using scanner in action
   - [What is a scanner?](https://github.com/muhamed-hassan/l2-of-information-technology/wiki/Using-scanner-in-action#what-is-a-scanner)
+  - [How to connect a scanner to a computer?](https://www.wikihow.com/Connect-a-Scanner-to-a-Computer)
 
 * [Using printers in action](https://github.com/muhamed-hassan/safe_planet/wiki/How-to-purchase-a-printer)
 
