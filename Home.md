@@ -59,6 +59,10 @@ The contents shall be explained in the native language.
 
 * [Using printers in action](https://github.com/muhamed-hassan/safe_planet/wiki/How-to-purchase-a-printer)
 
+* Input and output devices that can be attached to the computer
+  - [Input devices](https://en.wikipedia.org/wiki/Input_device)
+  - [Output devices](https://en.wikipedia.org/wiki/Output_device)
+
 ***
 ***
 
