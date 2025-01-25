@@ -78,5 +78,7 @@ The contents shall be explained in the native language.
 ***
 ***
 
+![ict](https://github.com/user-attachments/assets/d4e85d54-6ad2-4e12-8266-418529ef3c75)
+
 ![history-of-christmas](https://github.com/user-attachments/assets/dca9e453-e598-4f4a-8cdc-f5ad9eab3762)
 
