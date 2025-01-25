@@ -22,6 +22,8 @@ The contents shall be explained in the native language.
 
 # Contents:
 
+* [What is the information technology?](https://en.wikipedia.org/wiki/Information_technology)
+
 * [Getting started with windows-os](https://github.com/muhamed-hassan/l2-of-information-technology/wiki/Getting-started-with-windows%E2%80%90os)
   - [Exploring the desktop](https://github.com/muhamed-hassan/l2-of-information-technology/wiki/Getting-started-with-windows%E2%80%90os#exploring-the-desktop)
   - [Exploring the taskbar](https://github.com/muhamed-hassan/l2-of-information-technology/wiki/Getting-started-with-windows%E2%80%90os#exploring-the-taskbar)
