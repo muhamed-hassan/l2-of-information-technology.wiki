@@ -71,6 +71,8 @@ The contents shall be explained in the native language.
 
 * [Table of keyboard shortcuts (windows-os ones)](https://en.wikipedia.org/wiki/Table_of_keyboard_shortcuts)
 
+* [What is a computer network?](https://en.wikipedia.org/wiki/Computer_network)
+
 ***
 ***
 
