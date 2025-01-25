@@ -75,6 +75,8 @@ The contents shall be explained in the native language.
 
 * [What is a computer network?](https://en.wikipedia.org/wiki/Computer_network)
 
+* [What is the internet?](https://en.wikibooks.org/wiki/Computers_for_Beginners/Internet)
+
 * [What is an e-government?](https://en.wikipedia.org/wiki/E-government)
 
 ***
