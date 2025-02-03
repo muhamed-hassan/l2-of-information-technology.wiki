@@ -86,3 +86,7 @@ The contents shall be explained in the native language.
 
 ![history-of-christmas](https://github.com/user-attachments/assets/dca9e453-e598-4f4a-8cdc-f5ad9eab3762)
 
+***
+***
+
+[Recommended quiet places to calm you a bit if you need](https://github.com/muhamed-hassan/safe_planet/wiki/Quiet-places-to-calm-you-a-bit-if-you-need) 🌍 ✅ 💯
