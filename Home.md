@@ -79,6 +79,8 @@ The contents shall be explained in the native language.
 
 * [What is an e-government?](https://en.wikipedia.org/wiki/E-government)
 
+* [Handling malicious software](https://github.com/muhamed-hassan/l2-of-information-technology/wiki/Handling-malicious-software)
+
 ***
 ***
 
