@@ -1,5 +1,0 @@
-* [Getting started with windows-os](https://github.com/muhamed-hassan/l2-of-information-technology/wiki/Getting-started-with-windows%E2%80%90os)
-* [Working with applications using control panel](https://github.com/muhamed-hassan/l2-of-information-technology/wiki/Working-with-applications-using-control-panel)
-* [Working with folders and files](https://github.com/muhamed-hassan/l2-of-information-technology/wiki/Working-with-folders-and-files)
-* [Working with e-mails using Gmail](https://github.com/muhamed-hassan/l2-of-information-technology/wiki/Working-with-e%E2%80%90mails-using-Gmail)
-* [Using scanner in action](https://github.com/muhamed-hassan/l2-of-information-technology/wiki/Using-scanner-in-action)
