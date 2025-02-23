@@ -83,6 +83,8 @@ The contents shall be explained in the native language.
 
 * [Handling malicious software](https://github.com/muhamed-hassan/l2-of-information-technology/wiki/Handling-malicious-software)
 
+* [How to handle social engineering?](https://github.com/muhamed-hassan/self-care/wiki/How-to-handle-social-engineering%3F)
+
 ***
 ***
 
