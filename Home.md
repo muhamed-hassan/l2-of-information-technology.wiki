@@ -81,6 +81,8 @@ The contents shall be explained in the native language.
 
 * [What is an e-government?](https://en.wikipedia.org/wiki/E-government)
 
+* [What is the digital privacy?](https://en.wikipedia.org/wiki/Digital_privacy)
+
 * [Handling malicious software](https://github.com/muhamed-hassan/l2-of-information-technology/wiki/Handling-malicious-software)
 
 * [How to handle social engineering?](https://github.com/muhamed-hassan/l2-of-information-technology/wiki/How-to-handle-social-engineering%3F)
