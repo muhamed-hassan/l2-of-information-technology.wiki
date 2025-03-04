@@ -8,8 +8,6 @@
 
 Buy a new [toner](https://en.wikipedia.org/wiki/Toner) upon need which means the ink is used completely.
 
-[Wikihow on printers.](https://www.wikihow.com/Category:Printers)
-
 ***
 
 # Choose windows-os one:
