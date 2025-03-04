@@ -56,7 +56,7 @@ The contents shall be explained in the native language.
   - [What is e-mail inbox?](https://github.com/muhamed-hassan/l2-of-information-technology/wiki/Working-with-e%E2%80%90mails-using-Gmail#e-mail-inbox)
   - [How to open a received e-email?](https://github.com/muhamed-hassan/l2-of-information-technology/wiki/Working-with-e%E2%80%90mails-using-Gmail#open-a-received-e-email)
   - [How to send an e-mail?](https://github.com/muhamed-hassan/l2-of-information-technology/wiki/Working-with-e%E2%80%90mails-using-Gmail#send-an-e-mail)
-  - [Example on life usage](https://github.com/muhamed-hassan/safe_planet/wiki/Email-Writing)
+  - [Example on life usage](https://github.com/muhamed-hassan/l2-of-information-technology/wiki/Working-with-e%E2%80%90mails-using-Gmail#example-on-life-usage)
 
 * Using scanner in action
   - [What is a scanner?](https://github.com/muhamed-hassan/l2-of-information-technology/wiki/Using-scanner-in-action#what-is-a-scanner)
