@@ -87,6 +87,8 @@ The contents shall be explained in the native language.
 
 * [How to handle social engineering?](https://github.com/muhamed-hassan/l2-of-information-technology/wiki/How-to-handle-social-engineering%3F)
 
+* [How to buy a desktop computer?](https://github.com/muhamed-hassan/l2-of-information-technology/wiki/How-to-buy-a-desktop-computer%3F)
+
 ***
 ***
 
