@@ -63,7 +63,7 @@ The contents shall be explained in the native language.
   - [How to connect a scanner to a computer?](https://www.wikihow.com/Connect-a-Scanner-to-a-Computer)
   - [How to scan documents?](https://www.wikihow.com/Scan-Documents)
 
-* [Using printers in action](https://github.com/muhamed-hassan/safe_planet/wiki/How-to-purchase-a-printer)
+* [Using printers in action](https://github.com/muhamed-hassan/l2-of-information-technology/wiki/Using-printers-in-action)
 
 * Input and output devices that can be attached to the computer
   - [Input devices](https://en.wikipedia.org/wiki/Input_device)
@@ -94,6 +94,10 @@ The contents shall be explained in the native language.
 * [How to control a Windows-OS service?](https://github.com/muhamed-hassan/l2-of-information-technology/wiki/How-to-control-a-Windows%E2%80%90OS-service%3F)
 
 * [How to speed up the Windows‐OS startup?](https://github.com/muhamed-hassan/l2-of-information-technology/wiki/How-to-speed-up-the-Windows%E2%80%90OS-startup%3F)
+
+* [Why you might need to buy a tablet?](https://github.com/muhamed-hassan/l2-of-information-technology/wiki/Why-you-might-need-to-buy-a-tablet%3F)
+
+* [Suggested routers for home.](https://github.com/muhamed-hassan/l2-of-information-technology/wiki/Suggested-routers-for-home)
 
 ***
 ***
