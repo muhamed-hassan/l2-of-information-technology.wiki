@@ -1,3 +1,5 @@
+![jeh7-SYr_8Ium_1024](https://github.com/user-attachments/assets/148e3e9c-dee5-4753-9be5-0dadc93dce24)
+
 # What is a [tablet](https://en.wikipedia.org/wiki/Tablet_computer)?
 
 It's considered a lightweight laptop, and can be used in isolated areas that might have internet connectivity as military units in the desert.
