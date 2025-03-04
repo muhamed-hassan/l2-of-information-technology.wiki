@@ -110,5 +110,3 @@ The contents shall be explained in the native language.
 ***
 
 # [Recommended quiet places to calm you a bit if you need](https://github.com/muhamed-hassan/safe_planet/wiki/Quiet-places-to-calm-you-a-bit-if-you-need) 🌍 ✅ 💯
-
-![anonymous-hacker-data-breach-5k-1920x1080-7](https://github.com/user-attachments/assets/21a673cf-8715-4230-91d1-dd056d4fd8b8)
