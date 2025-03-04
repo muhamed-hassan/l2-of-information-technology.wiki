@@ -37,3 +37,26 @@ It's a place to hold your incoming emails from others.
 # Send an e-mail:
 
 ![image 2](https://github.com/user-attachments/assets/fe159e65-4b93-407e-92dc-320665255037)
+
+***
+***
+
+# Example on life usage:
+
+### References:
+
+* [Write an Email](https://www.wikihow.com/Write-an-Email)
+
+* [Write a Professional Email](https://www.wikihow.com/Write-a-Professional-Email)
+
+* [List of Email Abbreviations](https://en.wikipedia.org/wiki/List_of_email_subject_abbreviations)
+
+* [Microsoft Outlook](https://en.wikipedia.org/wiki/Microsoft_Outlook)
+  - To be used inside a [respectful organization](https://github.com/muhamed-hassan/specialized-software-development-company-java-backend) for internal/external communication purposes as an [EMPLOYEE](https://simple.wikipedia.org/wiki/Employee)
+
+* [Gmail](https://en.wikipedia.org/wiki/Gmail)
+  - To be used for personal purposes as communication with other people and organizations.
+
+* **For HR Stuff:** [Candidate's interview invitation template](https://github.com/muhamed-hassan/safe_planet/wiki/Candidate's-interview-invitation-template)
+
+* **For Job Seeker:** [Job application submission template](https://github.com/muhamed-hassan/safe_planet/wiki/Job-application-submission-template)
