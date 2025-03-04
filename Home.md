@@ -89,6 +89,12 @@ The contents shall be explained in the native language.
 
 * [How to buy a desktop computer?](https://github.com/muhamed-hassan/l2-of-information-technology/wiki/How-to-buy-a-desktop-computer%3F)
 
+* [Get underlying machine's specifications AKA double checking the machine you have bought.](https://github.com/muhamed-hassan/l2-of-information-technology/wiki/Get-underlying-machine's-specifications)
+
+* [How to control a Windows-OS service?](https://github.com/muhamed-hassan/l2-of-information-technology/wiki/How-to-control-a-Windows%E2%80%90OS-service%3F)
+
+* [How to speed up the Windows‐OS startup?](https://github.com/muhamed-hassan/l2-of-information-technology/wiki/How-to-speed-up-the-Windows%E2%80%90OS-startup%3F)
+
 ***
 ***
 
