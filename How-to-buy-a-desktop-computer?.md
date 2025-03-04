@@ -34,3 +34,8 @@ Use your fucken resources like CASH wisely 🧠, DON'T mentally block yourself i
 Upon identifying a malfunctioning in the computer, then you have to go to the technical-support-branch directly that is related to the purchased brand as Dell, Hp, ... etc.
 
 Do not trust ⛔️ uneducated people who clean those electronic pieces using soap and water to claim later that those things got fixed by luck 😀.
+
+***
+***
+
+![anonymous-hacker-data-breach-5k-1920x1080-7](https://github.com/user-attachments/assets/21a673cf-8715-4230-91d1-dd056d4fd8b8)
