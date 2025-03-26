@@ -1,1 +1,20 @@
 First of all, you can use the instructions mentioned [HERE](https://github.com/muhamed-hassan/l2-of-information-technology/wiki/How-to-buy-a-desktop-computer%3F) to reach the shop easily.
+
+***
+
+In case of [cash 💷](https://en.wikipedia.org/wiki/Cash) shortage, choose **installments payment method** upon availability.
+
+**`Suggested brand (model)`** is <laptopModel> which is a good one for laptop types.
+
+Just use their [`website`]() to check your needs before purchasing it from the information technology mall if you want.
+
+**Main components:**
+* [RAM](https://en.wikipedia.org/wiki/Random-access_memory)
+* [CPU](https://en.wikipedia.org/wiki/Central_processing_unit)
+* Disk: [HDD](https://en.wikipedia.org/wiki/Hard_disk_drive) vs. [SDD](https://en.wikipedia.org/wiki/Solid-state_drive)
+
+### Example on the purchasing process from an information technology mall: `[Ask the sales-person as below]`
+
+I need DELL laptop from the model of "laptopModel" that has 16 G RAM, i7 CPU, 250 G of disk storage of type SSD. You shall find windows-os is pre-installed which means you do not have to install the windows-os yourself.
+
+Then ask him/her on getting a keyboard, mouse, mousepad, monitor, and earphone.
