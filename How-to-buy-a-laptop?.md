@@ -17,4 +17,4 @@ Just use their [`website`]() to check your needs before purchasing it from the i
 
 I need DELL laptop from the model of "laptopModel" that has 16 G RAM, i7 CPU, 250 G of disk storage of type SSD. You shall find windows-os is pre-installed which means you do not have to install the windows-os yourself.
 
-Then ask him/her on getting a keyboard, mouse, mousepad, monitor, and earphone.
+Then ask him/her on getting a mouse, mousepad, and earphone.
