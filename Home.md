@@ -87,7 +87,9 @@ The contents shall be explained in the native language.
 
 * [How to handle social engineering?](https://github.com/muhamed-hassan/l2-of-information-technology/wiki/How-to-handle-social-engineering%3F)
 
-* [How to buy a desktop computer?](https://github.com/muhamed-hassan/l2-of-information-technology/wiki/How-to-buy-a-desktop-computer%3F)
+* How to buy a computer?
+  - [Desktop computer?](https://github.com/muhamed-hassan/l2-of-information-technology/wiki/How-to-buy-a-desktop-computer%3F)
+  - [Laptop?](https://github.com/muhamed-hassan/l2-of-information-technology/wiki/How-to-buy-a-laptop%3F)
 
 * [Get underlying machine's specifications AKA double checking the machine you have bought.](https://github.com/muhamed-hassan/l2-of-information-technology/wiki/Get-underlying-machine's-specifications)
 
