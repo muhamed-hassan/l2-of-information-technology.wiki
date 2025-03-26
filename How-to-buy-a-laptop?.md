@@ -1,0 +1,1 @@
+First of all, you can use the instructions mentioned [HERE](https://github.com/muhamed-hassan/l2-of-information-technology/wiki/How-to-buy-a-desktop-computer%3F) to reach the shop easily.
