@@ -8,4 +8,4 @@ You can use [google maps 🗺](https://en.wikipedia.org/wiki/Google_Maps) via yo
 
 ***
 
-In case of [cash 💷](https://en.wikipedia.org/wiki/Cash) shortage, ask for **installments payment method** if it does exist.
+In case of cash 💷 shortage, ask for **installments payment method** ✅ 🌍 💯 if it does exist.
