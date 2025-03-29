@@ -1,0 +1,1 @@
+# What is a [USB flash drive](https://en.wikipedia.org/wiki/USB_flash_drive)?
