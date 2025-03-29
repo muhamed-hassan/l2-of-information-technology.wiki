@@ -2,13 +2,13 @@
 
 ### It can be purchased from the nearest `information-technology-mall`: 
 
-**`Ask the sales-person for:`** A wired usb HP printer that prints black and white paper only.
+**Printer:** Ask for a wired-USB HP-printer that prints black and white paper only.
 
-**Paper type:** [A4](https://en.wikipedia.org/wiki/ISO_216#A_series) => purchased as a package from the nearest [stationary](https://en.wikipedia.org/wiki/Stationery)
+* **Paper type:** [A4](https://en.wikipedia.org/wiki/ISO_216#A_series) => purchased as a package from the nearest [stationary](https://en.wikipedia.org/wiki/Stationery)
 
-**Ink type:** black and white => purchased from the nearest `information-technology-mall` as a `toner-package`
+* **Ink type:** black and white => purchased from the nearest `information-technology-mall` as a `toner-package`
 
-Buy a new [toner](https://en.wikipedia.org/wiki/Toner) upon need which means the ink is used completely.
+  - Buy a new [toner](https://en.wikipedia.org/wiki/Toner) upon need which means the ink is used completely.
 
 ***
 
