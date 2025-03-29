@@ -7,7 +7,7 @@ Just use their [`website`](https://www.dell.com/en-us/search/optiplex%20small%20
 * [CPU](https://en.wikipedia.org/wiki/Central_processing_unit)
 * Disk: [HDD](https://en.wikipedia.org/wiki/Hard_disk_drive) vs. [SDD](https://en.wikipedia.org/wiki/Solid-state_drive)
 
-### Example on the purchasing process from an information technology mall: `[Ask the sales-person as below]`
+### Example on the purchasing process from the nearest `information technology mall`: `[Ask the sales-person as below]`
 
 I need DELL computer-case from the model of "OptiPlex [Small Form Factor](https://en.wikipedia.org/wiki/Small_form_factor_PC)" that has 8 G RAM, i5 CPU, 250 G of disk storage of type HDD. You shall find windows-os is pre-installed in such type of pre-compiled computer cases which means you do not have to install the windows-os yourself.
 
