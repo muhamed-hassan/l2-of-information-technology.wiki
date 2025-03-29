@@ -70,6 +70,7 @@ The contents shall be explained in the native language.
   - [Output devices](https://en.wikipedia.org/wiki/Output_device)
 
 * What is [a computer data storage](https://en.wikipedia.org/wiki/Computer_data_storage)?
+  - [USB flash drive](https://github.com/muhamed-hassan/l2-of-information-technology/wiki/USB-flash-drive)
 
 * [Classes of computers](https://en.wikipedia.org/wiki/Classes_of_computers)
 
