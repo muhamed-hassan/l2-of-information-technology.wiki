@@ -63,6 +63,8 @@ The contents shall be explained in the native language.
   - [How to connect a scanner to a computer?](https://www.wikihow.com/Connect-a-Scanner-to-a-Computer)
   - [How to scan documents?](https://www.wikihow.com/Scan-Documents)
 
+* [How to do shopping from the nearest information technology mall 🛒](https://github.com/muhamed-hassan/l2-of-information-technology/wiki/How-to-do-shopping-from-the-nearest-information-technology-mall)
+
 * [Using printers in action](https://github.com/muhamed-hassan/l2-of-information-technology/wiki/Using-printers-in-action)
 
 * Input and output devices that can be attached to the computer
