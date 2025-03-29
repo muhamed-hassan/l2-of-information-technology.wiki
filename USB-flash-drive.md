@@ -8,6 +8,6 @@
 
 ![71glNCqCOfL](https://github.com/user-attachments/assets/bc9fa37d-0eeb-4761-ae89-88e5dd0d6e4b)
 
-![6111ux9xt_l _ac_sl1500_](https://github.com/user-attachments/assets/4b283862-a09f-4c96-8951-d1f9c31734a9)
+![Kingston-16GB-USB-3-0-DataTraveler-SE9-G2-Metal-casing-1000x1000](https://github.com/user-attachments/assets/1500117e-712b-4530-af76-f638b7bf88ba)
 
 ![61FZXKzyq6L](https://github.com/user-attachments/assets/1e1b3d05-6ec2-4a31-a5ae-3720150bc8d9)
