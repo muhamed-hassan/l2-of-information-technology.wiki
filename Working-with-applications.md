@@ -15,3 +15,12 @@
 ## Install it
 
 ![4](https://github.com/user-attachments/assets/2d5f8645-161d-4a51-a161-d3995099870b)
+
+***
+***
+***
+***
+
+# Uninstall application from your cell phone:
+
+
