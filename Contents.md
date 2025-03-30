@@ -79,3 +79,10 @@
 * [Suggested routers for home.](https://github.com/muhamed-hassan/l2-of-information-technology/wiki/Suggested-routers-for-home)
 
 * [How to use navigation from cell phone](https://github.com/muhamed-hassan/l2-of-information-technology/wiki/How-to-use-navigation-from-cell-phone)
+
+***
+***
+
+![ict](https://github.com/user-attachments/assets/d4e85d54-6ad2-4e12-8266-418529ef3c75)
+
+![history-of-christmas](https://github.com/user-attachments/assets/dca9e453-e598-4f4a-8cdc-f5ad9eab3762)
