@@ -104,6 +104,8 @@ The contents shall be explained in the native language.
 
 * [Suggested routers for home.](https://github.com/muhamed-hassan/l2-of-information-technology/wiki/Suggested-routers-for-home)
 
+* [How to use navigation from cell phone](https://github.com/muhamed-hassan/l2-of-information-technology/wiki/How-to-use-navigation-from-cell-phone)
+
 ***
 ***
 
