@@ -47,3 +47,7 @@ You can check this [**website**](https://www.pexels.com/search/mobile%20wallpape
 ***
 
 ### [Working with applications](https://github.com/muhamed-hassan/l2-of-information-technology/wiki/Working-with-applications)
+
+***
+
+### [Use your smart phone as a scanner to get photocopies](https://github.com/muhamed-hassan/l2-of-information-technology/wiki/Use-your-smart-phone-as-a-scanner-to-get-photocopies)
