@@ -7,3 +7,8 @@
 ![1 - Click on properties of the service](https://github.com/muhamed-hassan/safe_planet/assets/17825804/cda25fce-2c74-455c-bda5-17177eb30e28)
 
 ![image](https://github.com/muhamed-hassan/safe_planet/assets/17825804/103cc383-bb42-443a-9f6f-6190ad4cc6ac)
+
+***
+
+Note that, when you're done using that os's service, you have to `stop` it as you started. This will have a positive impact on memory and cpu usage, just check the Task-Manager to see the difference.
+
