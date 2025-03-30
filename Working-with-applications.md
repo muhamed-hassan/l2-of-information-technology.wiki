@@ -23,4 +23,20 @@
 
 # Uninstall application from your cell phone:
 
+## Swipe bottom, then click on settings-icon on your cell-phone
 
+
+
+## Select app-settings icon
+
+
+
+## Search for the application
+
+
+
+## Select it
+
+
+
+## Uninstall it
