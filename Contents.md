@@ -73,7 +73,7 @@
     - [Laptop](https://github.com/muhamed-hassan/l2-of-information-technology/wiki/How-to-buy-a-laptop%3F)
   - [Using printers in action](https://github.com/muhamed-hassan/l2-of-information-technology/wiki/Using-printers-in-action)
   - [Why you might need to buy a tablet?](https://github.com/muhamed-hassan/l2-of-information-technology/wiki/Why-you-might-need-to-buy-a-tablet%3F)
-    - [USB flash drive](https://github.com/muhamed-hassan/l2-of-information-technology/wiki/USB-flash-drive)
+  - [USB flash drive](https://github.com/muhamed-hassan/l2-of-information-technology/wiki/USB-flash-drive)
   - [Suggested routers for home.](https://github.com/muhamed-hassan/l2-of-information-technology/wiki/Suggested-routers-for-home)
 
 ***
