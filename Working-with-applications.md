@@ -43,3 +43,6 @@
 
 ![Screenshot_20250330_095452_Settings](https://github.com/user-attachments/assets/8ec44785-b998-4705-8b54-775f8ecb85d0)
 
+***
+
+# Uninstalling unnecessary applications is good, because it'll reduce memory (RAM) consumption, hence the battery consumption
