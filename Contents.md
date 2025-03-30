@@ -68,13 +68,14 @@
 ### [How to use navigation from cell phone](https://github.com/muhamed-hassan/l2-of-information-technology/wiki/How-to-use-navigation-from-cell-phone)
 
 ### [How to do shopping from the nearest information technology mall 🛒](https://github.com/muhamed-hassan/l2-of-information-technology/wiki/How-to-do-shopping-from-the-nearest-information-technology-mall)
-  - How to buy a computer?
+  - Computer
     - [Desktop computer](https://github.com/muhamed-hassan/l2-of-information-technology/wiki/How-to-buy-a-desktop-computer%3F)
     - [Laptop](https://github.com/muhamed-hassan/l2-of-information-technology/wiki/How-to-buy-a-laptop%3F)
-  - [Using printers in action](https://github.com/muhamed-hassan/l2-of-information-technology/wiki/Using-printers-in-action)
-  - [Why you might need to buy a tablet?](https://github.com/muhamed-hassan/l2-of-information-technology/wiki/Why-you-might-need-to-buy-a-tablet%3F)
+    - [Cell phone](https://github.com/muhamed-hassan/l2-of-information-technology/wiki/How-to-buy-a-cell-phone)
+  - [Printer](https://github.com/muhamed-hassan/l2-of-information-technology/wiki/Using-printers-in-action)
+  - [Tablet](https://github.com/muhamed-hassan/l2-of-information-technology/wiki/Why-you-might-need-to-buy-a-tablet%3F)
   - [USB flash drive](https://github.com/muhamed-hassan/l2-of-information-technology/wiki/USB-flash-drive)
-  - [Suggested routers for home.](https://github.com/muhamed-hassan/l2-of-information-technology/wiki/Suggested-routers-for-home)
+  - [Router](https://github.com/muhamed-hassan/l2-of-information-technology/wiki/Suggested-routers-for-home)
 
 ***
 ***
