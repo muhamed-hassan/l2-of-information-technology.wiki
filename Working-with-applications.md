@@ -25,18 +25,21 @@
 
 ## Swipe bottom, then click on settings-icon on your cell-phone
 
-
+![Screenshot_20250330_094704_One UI Home](https://github.com/user-attachments/assets/6d8ced4d-87c1-4c39-9285-f4f4dee22c12)
 
 ## Select app-settings icon
 
-
+![Screenshot_20250330_094809_Settings](https://github.com/user-attachments/assets/54eba287-999c-4a87-9f66-ef4d92728c44)
 
 ## Search for the application
 
-
+![Screenshot_20250330_094850_Settings](https://github.com/user-attachments/assets/827edb0a-86b7-4fbd-a09c-61b6f2e2b8bc)
 
 ## Select it
 
-
+![Screenshot_20250330_094912_Settings](https://github.com/user-attachments/assets/a6036072-053b-4c68-b08b-ccdfeb864929)
 
 ## Uninstall it
+
+![Screenshot_20250330_095452_Settings](https://github.com/user-attachments/assets/8ec44785-b998-4705-8b54-775f8ecb85d0)
+
