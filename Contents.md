@@ -77,7 +77,7 @@
   - [Online payment using your bank card information](https://github.com/muhamed-hassan/l2-of-information-technology/wiki/Online-payment-using-your-bank-card-information)
 
 ### [How to do shopping from the nearest information technology mall 🛒](https://github.com/muhamed-hassan/l2-of-information-technology/wiki/How-to-do-shopping-from-the-nearest-information-technology-mall)
-  - Computer
+  - [Computer](https://en.wikipedia.org/wiki/Computer)
     - [Desktop computer](https://github.com/muhamed-hassan/l2-of-information-technology/wiki/How-to-buy-a-desktop-computer%3F)
     - [Laptop](https://github.com/muhamed-hassan/l2-of-information-technology/wiki/How-to-buy-a-laptop%3F)
     - [Cell phone](https://github.com/muhamed-hassan/l2-of-information-technology/wiki/How-to-buy-a-cell-phone)
