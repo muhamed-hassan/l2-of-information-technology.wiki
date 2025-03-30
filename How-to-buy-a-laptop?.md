@@ -13,6 +13,8 @@ I need DELL laptop from the model of [Dell inspiron](https://en.wikipedia.org/wi
 
 Then ask him/her on getting a mouse, mousepad, laptop cooler, and earphone.
 
+You might want to ask about a [laptop backpack](https://github.com/muhamed-hassan/l2-of-information-technology/wiki/Laptop-backpacks).
+
 ***
 
 ![61zRDADh+YS _AC_SL1500_](https://github.com/user-attachments/assets/95a354e5-5825-4555-ab8d-00a7182262f1)
