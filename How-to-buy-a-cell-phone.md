@@ -44,4 +44,6 @@ You can check this [**website**](https://www.pexels.com/search/mobile%20wallpape
 
 ### [Working the SIM card](https://github.com/muhamed-hassan/l2-of-information-technology/wiki/Working-the-SIM-card)
 
+***
 
+### [Working with applications](https://github.com/muhamed-hassan/l2-of-information-technology/wiki/Working-with-applications)
