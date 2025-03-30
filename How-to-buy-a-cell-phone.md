@@ -54,7 +54,7 @@ You might need to buy a cover for your mobile later, if it's not already include
 
 You need to have an account via their website or mobile-app (you need to install this one on your mobile first).
 
-You can re-charge the balance in your SIM-card using your [bank-card](https://github.com/muhamed-hassan/self-care/wiki/Online-payment-using-your-bank-card-information) online.
+You can re-charge the balance in your SIM-card using your [bank-card](https://github.com/muhamed-hassan/l2-of-information-technology/wiki/Online-payment-using-your-bank-card-information) online.
 
 ***
 
