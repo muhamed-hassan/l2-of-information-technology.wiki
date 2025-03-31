@@ -84,6 +84,21 @@ It's recommended to put your mobile in **`silent-mode`** to avoid distraction du
 ***
 ***
 
+# Locate the nearest transportation station:
+
+**Used text 📝 to search in [google maps 🗺](https://en.wikipedia.org/wiki/Google_Maps) which you can find in [google search engine 🔍](https://en.wikipedia.org/wiki/Google_Search):** `Nearby <TRANSPORTATION_TYPE> stations`
+
+You can use [google maps 🗺](https://en.wikipedia.org/wiki/Google_Maps) via your cell-phone 📱 or your computer 💻.
+
+### Transportation types:
+
+* Bus
+* Subway
+* Tram
+
+***
+***
+
 # FYA / FYI:
 
 `Private vehicles` ☠ 💩 🏳️‍🌈 🛡 ⚠ 🚫 ❌ are driven by terrorists and families of gangs and thugs. They should not be able to issue a driving-license because it is a **`corruption-case`** made via **private-sector** per country.
