@@ -57,6 +57,6 @@ It's a place to hold your incoming emails from others.
 * [Gmail](https://en.wikipedia.org/wiki/Gmail)
   - To be used for personal purposes as communication with other people and organizations.
 
-* **For HR Stuff:** [Candidate's interview invitation template](https://github.com/muhamed-hassan/safe_planet/wiki/Candidate's-interview-invitation-template)
+* **For HR Stuff:** [Candidate's interview invitation template](https://github.com/muhamed-hassan/l2-of-information-technology/wiki/Candidate's-interview-invitation-template)
 
 * **For Job Seeker:** [Job application submission template](https://github.com/muhamed-hassan/safe_planet/wiki/Job-application-submission-template)
