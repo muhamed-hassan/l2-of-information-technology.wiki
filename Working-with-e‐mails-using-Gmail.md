@@ -59,4 +59,4 @@ It's a place to hold your incoming emails from others.
 
 * **For HR Stuff:** [Candidate's interview invitation template](https://github.com/muhamed-hassan/l2-of-information-technology/wiki/Candidate's-interview-invitation-template)
 
-* **For Job Seeker:** [Job application submission template](https://github.com/muhamed-hassan/safe_planet/wiki/Job-application-submission-template)
+* **For Job Seeker:** [Job application submission template](https://github.com/muhamed-hassan/l2-of-information-technology/wiki/Job-application-submission-template)
