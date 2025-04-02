@@ -31,6 +31,8 @@
   - [How to open a received e-email?](https://github.com/muhamed-hassan/l2-of-information-technology/wiki/Working-with-e%E2%80%90mails-using-Gmail#open-a-received-e-email)
   - [How to send an e-mail?](https://github.com/muhamed-hassan/l2-of-information-technology/wiki/Working-with-e%E2%80%90mails-using-Gmail#send-an-e-mail)
   - [Example on life usage](https://github.com/muhamed-hassan/l2-of-information-technology/wiki/Working-with-e%E2%80%90mails-using-Gmail#example-on-life-usage)
+  - Another email provider will be needed that is called [**`ms-outlook`**](https://en.wikipedia.org/wiki/Microsoft_Outlook), it has similar functionality, but it'll be needed ONLY if you're working as an employee for business communications whether in governmental entities or economical entities.
+    - No worries mate 😇 🎅, the IT stuff will create it for you and give you its usage instructions.
 
 ### Using scanner in action
   - [What is a scanner?](https://github.com/muhamed-hassan/l2-of-information-technology/wiki/Using-scanner-in-action#what-is-a-scanner)
