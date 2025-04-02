@@ -1,3 +1,5 @@
+# It's recommended to be bought starting from `18 years old`.
+
 ![samurai_knight_by_turbaturtle_di81des-fullview](https://github.com/user-attachments/assets/91a3151f-9769-4b76-8638-bf767ab59108)
 
 ***
