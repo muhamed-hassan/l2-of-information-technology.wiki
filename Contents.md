@@ -90,6 +90,11 @@
   - [USB flash drive](https://github.com/muhamed-hassan/l2-of-information-technology/wiki/USB-flash-drive)
   - [Router](https://github.com/muhamed-hassan/l2-of-information-technology/wiki/Suggested-routers-for-home)
 
+### Overview about [telecommunications](https://en.wikipedia.org/wiki/Telecommunications)
+  - [Landline](https://en.wikipedia.org/wiki/Landline)
+  - [Cellular network](https://en.wikipedia.org/wiki/Cellular_network)
+  - [Internet service provider](https://en.wikipedia.org/wiki/Internet_service_provider)
+
 ***
 ***
 
