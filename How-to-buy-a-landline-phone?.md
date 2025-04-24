@@ -18,3 +18,15 @@ You can use [google maps 🗺](https://en.wikipedia.org/wiki/Google_Maps) via yo
 ![61X1H0JEVrL _AC_UF1000,1000_QL80_](https://github.com/user-attachments/assets/fdcf4a82-1d54-4be9-ad5d-8cdbdf994801)
 
 ![71rVLKNXpKL _AC_SL1500_](https://github.com/user-attachments/assets/850fd6ff-0724-49e0-81f6-d865c1927c0f)
+
+***
+
+## Phone wall jack:
+
+![9-Ways-To-Transform-Your-Old-Wall-Mounted-Phone-Jack](https://github.com/user-attachments/assets/45f29bf5-4513-45a4-aaf4-ddf10f4140bc)
+
+***
+
+## Phone cable:
+
+![front](https://github.com/user-attachments/assets/9e7e82da-0091-4334-9c00-5f6bb7921915)
