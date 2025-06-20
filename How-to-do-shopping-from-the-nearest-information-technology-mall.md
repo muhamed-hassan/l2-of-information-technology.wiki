@@ -23,3 +23,15 @@ You can use [google maps 🗺](https://en.wikipedia.org/wiki/Google_Maps) via yo
 In case of cash 💷 shortage, ask for **installments payment method** ✅ 🌍 💯 if it does exist.
 
 Ask the `sales-person` about what you need as it'll be mentioned in the next lessons. You can write down what you want on a paper instead of memorizing it to make your life easier 😇 🎅.
+
+***
+***
+
+![Laptops_in_store_20170514](https://github.com/user-attachments/assets/c07cc198-bacf-409e-b53c-86f52cafce9d)
+
+![23b4fcb6485ba4f05e3dff7e984bb29](https://github.com/user-attachments/assets/dbdca8b9-4667-40c5-b6bd-42833d6419c2)
+
+![capi-galerie-03](https://github.com/user-attachments/assets/5a412c40-df50-4931-bd7f-016877d21825)
+
+![Electronics-Shop](https://github.com/user-attachments/assets/8f42058d-e2b1-40de-9442-0c7d99a81fd0)
+
