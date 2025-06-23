@@ -11,7 +11,7 @@ Just use their [`website`](https://www.dell.com/en-us/shop/scc/scr/laptops/appre
 
 I need DELL laptop from the model of [Dell inspiron](https://en.wikipedia.org/wiki/Dell_Inspiron_laptops) that has 16 G RAM, i7 CPU, 250 G of disk storage of type SSD. You shall find windows-os is pre-installed which means you do not have to install the windows-os yourself.
 
-Then ask him/her on getting a mouse, mousepad, laptop cooler, and earphone.
+Then ask him/her on getting a wired-usb mouse, mousepad, laptop cooler, and earphone.
 
 [Screen size](https://en.wikipedia.org/wiki/Display_size) is measured in [inch](https://en.wikipedia.org/wiki/Inch) and is bought as a range of 17'' to 15'' for home usages.
 
