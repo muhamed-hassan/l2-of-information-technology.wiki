@@ -13,7 +13,7 @@ I need DELL laptop from the model of [Dell inspiron](https://en.wikipedia.org/wi
 
 Then ask him/her on getting a wired-usb mouse, mousepad, laptop cooler, and earphone.
 
-[Screen size](https://en.wikipedia.org/wiki/Display_size) is measured in [inch](https://en.wikipedia.org/wiki/Inch) and is bought as a range of 17'' to 15'' for home usages.
+[Screen size](https://en.wikipedia.org/wiki/Display_size) is measured in [inch](https://en.wikipedia.org/wiki/Inch) and is bought as an option of 17'' or 15'' for home usages.
 
 You might want to ask about a [laptop backpack](https://github.com/muhamed-hassan/l2-of-information-technology/wiki/Laptop-backpacks).
 
