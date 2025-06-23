@@ -15,7 +15,7 @@ I need DELL computer-case from the model of "OptiPlex [Small Form Factor](https:
 
 Then ask him/her on getting a wired-usb keyboard, wired-usb mouse, mousepad, monitor with power cable and display cable based on the available ports in it, and wired-usb headphone.
 
-[Screen size](https://en.wikipedia.org/wiki/Display_size) is measured in [inch](https://en.wikipedia.org/wiki/Inch) and is bought as a range of 17'' to 15'' for home usages.
+[Screen size](https://en.wikipedia.org/wiki/Display_size) is measured in [inch](https://en.wikipedia.org/wiki/Inch) and is bought as an option of 17'' or 15'' for home usages.
 
 ***
 
