@@ -13,7 +13,7 @@ Just use their [`website`](https://www.dell.com/en-us/search/optiplex%20small%20
 
 I need DELL computer-case from the model of "OptiPlex [Small Form Factor](https://en.wikipedia.org/wiki/Small_form_factor_PC)" that has 8 G RAM, i5 CPU, 250 G of disk storage of type HDD. You shall find windows-os is pre-installed in such type of pre-compiled computer cases which means you do not have to install the windows-os yourself.
 
-Then ask him/her on getting a keyboard, mouse, mousepad, monitor, and headphone.
+Then ask him/her on getting a wired-usb keyboard, wired-usb mouse, mousepad, monitor with power cable and display cable based on the available ports in it, and headphone.
 
 [Screen size](https://en.wikipedia.org/wiki/Display_size) is measured in [inch](https://en.wikipedia.org/wiki/Inch) and is bought as a range of 17'' to 15'' for home usages.
 
