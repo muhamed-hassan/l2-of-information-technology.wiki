@@ -13,7 +13,7 @@ I need DELL computer-case from the model of "OptiPlex [Small Form Factor](https:
 
 Then ask him/her on getting a keyboard, mouse, mousepad, monitor, and headphone.
 
-[Screen size](https://en.wikipedia.org/wiki/Display_size) is measured in inch and is bought as a range of 17'' to 15'' for home usages.
+[Screen size](https://en.wikipedia.org/wiki/Display_size) is measured in [inch](https://en.wikipedia.org/wiki/Inch) and is bought as a range of 17'' to 15'' for home usages.
 
 ***
 
