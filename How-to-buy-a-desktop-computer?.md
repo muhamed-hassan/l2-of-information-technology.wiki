@@ -1,5 +1,7 @@
 **`Suggested brand (model)`** is [Dell OptiPlex](https://en.wikipedia.org/wiki/Dell_OptiPlex) which is a good one for desktop types.
 
+Dell OptiPlex Small Form Factor (SFF) desktops are compact versions of the OptiPlex line, designed for space-constrained environments while still offering robust performance. Several models exist, including the **5000**, and **7000** series, with varying features and performance levels. 
+
 Just use their [`website`](https://www.dell.com/en-us/search/optiplex%20small%20form%20factor) to check your needs before purchasing it from the information technology mall if you want.
 
 **Main components:**
