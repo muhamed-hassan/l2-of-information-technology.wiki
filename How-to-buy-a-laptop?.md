@@ -28,3 +28,5 @@ You might want to ask about a [laptop backpack](https://github.com/muhamed-hassa
 ![logitech-studio-series-gaming-mouse-pad-kimo-store-8_1024x](https://github.com/user-attachments/assets/651639f0-6389-403d-b61e-e71cc0b080a8)
 
 ![71UVBXUresS _AC_SL1445_](https://github.com/user-attachments/assets/9f924a88-c3f6-40a1-9fe2-8f9d43cabe79)
+
+![s-l1600-webp](https://github.com/user-attachments/assets/9bd4be39-8b21-4490-9c12-20e20ecfa9fb)
