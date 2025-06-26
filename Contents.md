@@ -97,6 +97,8 @@
   - [Cellular network](https://en.wikipedia.org/wiki/Cellular_network)
   - [Internet service provider](https://en.wikipedia.org/wiki/Internet_service_provider)
 
+### [Computer desk sample](https://github.com/muhamed-hassan/self-care/wiki/Computer-desk-sample)
+
 ***
 ***
 
