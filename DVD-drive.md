@@ -15,8 +15,14 @@ DVD drive can play CDs as well.
 
 ***
 
-# Installed DVD drive inside a computer case:
+# Installed DVD drive: 
+
+## Inside a computer case:
 
 ![case with dvd drive](https://github.com/user-attachments/assets/7921b12a-5231-4284-8f84-ef1da29cd759)
 
-# Installed DVD drive inside a laptop:
+## Inside a laptop:
+
+![Dell-Inspiron-15-6-Laptop-AMD-E-Series-E2-7110-4GB-RAM](https://github.com/user-attachments/assets/0f0d5d67-f331-4271-a053-4474ee68fa67)
+
+
