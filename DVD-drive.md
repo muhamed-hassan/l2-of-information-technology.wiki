@@ -1,3 +1,8 @@
+DVD drive can play CDs as well.
+
+***
+*** 
+
 # Opened DVD drive:
 
 ![Sony_CRX310S-Internal-PC-DVD-Drive-Opened](https://github.com/user-attachments/assets/3c0b336f-4807-4179-b92d-0a924cc86798)
