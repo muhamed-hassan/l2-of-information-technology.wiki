@@ -7,6 +7,8 @@ Ask for a USB flash drive with a certain storage capacity as 500 G, 1 T, 2 T, 4 
 ***
 ***
 
+![HARDDISKEXTERNALHDDWDMYPASSPORT2T_1024x](https://github.com/user-attachments/assets/a95051a6-0068-4e4b-9ea4-011838297024)
+
 ![bigstock-An-External-Usb-Hard-Disk-Driv-433044116-1280x720](https://github.com/user-attachments/assets/9d42d45f-e739-44ca-8ee0-943a769ae6c3)
 
 ***
