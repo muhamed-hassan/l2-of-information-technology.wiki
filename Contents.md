@@ -46,7 +46,6 @@
 ### What is [a computer data storage](https://en.wikipedia.org/wiki/Computer_data_storage)?
 
 ### Optical disks
-  - What is the [CD](https://en.wikipedia.org/wiki/Compact_disc) and CD drive?
   - What is the [DVD](https://en.wikipedia.org/wiki/DVD) and DVD drive?
 
 ### [Classes of computers](https://en.wikipedia.org/wiki/Classes_of_computers)
