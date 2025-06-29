@@ -96,6 +96,7 @@
   - [Printer](https://github.com/muhamed-hassan/l2-of-information-technology/wiki/Using-printers-in-action)
   - [USB flash drive](https://github.com/muhamed-hassan/l2-of-information-technology/wiki/USB-flash-drive)
   - [Router](https://github.com/muhamed-hassan/l2-of-information-technology/wiki/Suggested-routers-for-home)
+  - [Portable hard disk](https://github.com/muhamed-hassan/l2-of-information-technology/wiki/Portable-hard-disk)
 
 ### Overview about [telecommunications](https://en.wikipedia.org/wiki/Telecommunications)
   - [Landline](https://en.wikipedia.org/wiki/Landline)
