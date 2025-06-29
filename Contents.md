@@ -46,7 +46,10 @@
 ### What is [a computer data storage](https://en.wikipedia.org/wiki/Computer_data_storage)?
 
 ### Optical disks
+  - What is the [CD](https://en.wikipedia.org/wiki/Compact_disc) and CD drive?
+    - CD drive can be found installed in both desktop computer and laptop.
   - What is the [DVD](https://en.wikipedia.org/wiki/DVD) and [DVD drive](https://github.com/muhamed-hassan/l2-of-information-technology/wiki/DVD-drive)?
+    - DVD drive can be found installed in both desktop computer and laptop.
 
 ### [Classes of computers](https://en.wikipedia.org/wiki/Classes_of_computers)
 
