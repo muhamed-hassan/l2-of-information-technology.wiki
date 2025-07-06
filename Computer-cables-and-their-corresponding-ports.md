@@ -49,3 +49,7 @@
 ## Headphone:
 
 ![64c333b015580049b212b5e6-logitech-wired-usb-headset-stereo](https://github.com/user-attachments/assets/fcbe1dbb-740b-433c-95ba-31fd4b5bc8ea)
+
+## Wireless USB adapter:
+
+![NPMER-MU6H_1024x1024](https://github.com/user-attachments/assets/8fea61a6-bf1e-4368-a0f2-2d44f75a2f13)
