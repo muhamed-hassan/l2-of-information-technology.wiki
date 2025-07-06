@@ -29,3 +29,9 @@
 ![case-back - monitor](https://github.com/user-attachments/assets/d074d648-9f92-4963-bb27-4ae1554413eb)
 
 ***
+
+# Available USB ports:
+
+
+
+# USB based devices that can be plugged into the computer:
