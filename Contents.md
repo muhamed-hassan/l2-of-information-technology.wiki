@@ -50,6 +50,9 @@
   - What is the [DVD](https://en.wikipedia.org/wiki/DVD) and [DVD drive](https://github.com/muhamed-hassan/l2-of-information-technology/wiki/DVD-drive)?
     - DVD drive can be found installed in both desktop computer and laptop.
 
+### Computer cables and their corresponding ports
+  - [Monitor](https://github.com/muhamed-hassan/l2-of-information-technology/wiki/Computer-cables-and-their-corresponding-ports#monitor)
+
 ### [Classes of computers](https://en.wikipedia.org/wiki/Classes_of_computers)
 
 ### [Table of keyboard shortcuts (windows-os ones)](https://en.wikipedia.org/wiki/Table_of_keyboard_shortcuts)
