@@ -57,3 +57,11 @@
 ***
 
 # Internet connection via a wired ethernet cable:
+
+![81QJh4IlW2L _AC_SL1500_](https://github.com/user-attachments/assets/1cca3efe-de58-43e9-b503-332361beab65)
+
+![case-back - wired internet connection](https://github.com/user-attachments/assets/fb308f7a-9730-440d-b3b9-87df6b8669a8)
+
+![AR-7667WnA-front](https://github.com/user-attachments/assets/85158164-550b-47fc-92a8-d4baa154a31b)
+
+![AR-7667WnA-back](https://github.com/user-attachments/assets/8f4f5359-0264-46bf-80e7-e8b615303413)
