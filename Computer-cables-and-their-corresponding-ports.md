@@ -1,3 +1,13 @@
+# Case:
+
+![case-back - main](https://github.com/user-attachments/assets/eb46977b-e113-458f-bba3-3fbe61bc6a05)
+
+## Power cable:
+
+![Hd87164ff6422408c9e33bed89156dde6K jpg_960x960q75](https://github.com/user-attachments/assets/0432950d-60d2-49d5-acc6-763c46e8763c)
+
+***
+
 # Monitor:
 
 ![1](https://github.com/user-attachments/assets/4d418f6a-2628-48d2-8cff-993dd061f118)
