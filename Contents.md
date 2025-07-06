@@ -51,6 +51,7 @@
     - DVD drive can be found installed in both desktop computer and laptop.
 
 ### Computer cables and their corresponding ports
+  - [Case](https://github.com/muhamed-hassan/l2-of-information-technology/wiki/Computer-cables-and-their-corresponding-ports#case)
   - [Monitor](https://github.com/muhamed-hassan/l2-of-information-technology/wiki/Computer-cables-and-their-corresponding-ports#monitor)
 
 ### [Classes of computers](https://en.wikipedia.org/wiki/Classes_of_computers)
