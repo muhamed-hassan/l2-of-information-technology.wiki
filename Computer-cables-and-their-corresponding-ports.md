@@ -30,8 +30,22 @@
 
 ***
 
-# Available USB ports:
-
-
-
 # USB based devices that can be plugged into the computer:
+
+## Available USB ports:
+
+![case-front - USB ports](https://github.com/user-attachments/assets/53269acb-27a7-4d0c-8a9d-cea7fb922262)
+
+![case-back - USB ports](https://github.com/user-attachments/assets/5d17928c-6045-4df0-87c4-82413c26136f)
+
+## Mouse:
+
+![263455515-820c1c0b-3a98-467b-a973-acf0e01c995a](https://github.com/user-attachments/assets/f0ab9d92-6887-42fd-9d26-3f558c424eb0)
+
+## Keyboard:
+
+![F7950930-01](https://github.com/user-attachments/assets/8a81e47d-accb-4073-b615-150528ff90b0)
+
+## Headphone:
+
+![64c333b015580049b212b5e6-logitech-wired-usb-headset-stereo](https://github.com/user-attachments/assets/fcbe1dbb-740b-433c-95ba-31fd4b5bc8ea)
