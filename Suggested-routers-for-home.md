@@ -6,9 +6,9 @@ It's nice to have a look at [this](https://github.com/muhamed-hassan/internal-it
 
 ***
 
-![wifi-router-2048px-4639](https://github.com/muhamed-hassan/safe_planet/assets/17825804/81feb4c0-2099-4a3e-96a5-bdec41e5d191)
+![AR-7667WnA-front](https://github.com/user-attachments/assets/85158164-550b-47fc-92a8-d4baa154a31b)
 
-![netgear-nighthawk-ax5400-wi-fi-6-router](https://github.com/muhamed-hassan/safe_planet/assets/17825804/4b8fd6e3-7bf7-4c13-91e1-a222a106ec18)
+![AR-7667WnA-back](https://github.com/user-attachments/assets/8f4f5359-0264-46bf-80e7-e8b615303413)
 
 ***
 ***
