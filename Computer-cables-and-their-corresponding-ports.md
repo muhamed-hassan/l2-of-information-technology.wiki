@@ -14,4 +14,8 @@
 
 ![KW9A8735-min](https://github.com/user-attachments/assets/d47907f9-bab0-4b5d-8f8a-3082c97e4ba8)
 
+## Will be connected to HDMI port:
+
+![case-back - monitor](https://github.com/user-attachments/assets/d074d648-9f92-4963-bb27-4ae1554413eb)
+
 ***
