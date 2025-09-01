@@ -56,6 +56,8 @@
   - [USB based devices that can be plugged into the computer](https://github.com/muhamed-hassan/l2-of-information-technology/wiki/Computer-cables-and-their-corresponding-ports#usb-based-devices-that-can-be-plugged-into-the-computer)
   - [Wired internet connection](https://github.com/muhamed-hassan/l2-of-information-technology/wiki/Computer-cables-and-their-corresponding-ports#internet-connection-via-a-wired-ethernet-cable)
   
+### [What is a digital pen?](https://github.com/muhamed-hassan/l2-of-information-technology/wiki/Digital-pen)
+
 ### [Classes of computers](https://en.wikipedia.org/wiki/Classes_of_computers)
 
 ### [Table of keyboard shortcuts (windows-os ones)](https://en.wikipedia.org/wiki/Table_of_keyboard_shortcuts)
