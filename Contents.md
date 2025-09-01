@@ -113,6 +113,8 @@
 
 ### [Computer desk sample](https://github.com/muhamed-hassan/self-care/wiki/Computer-desk-sample)
 
+### [How to use the keyboard effectively?](https://github.com/muhamed-hassan/l2-of-information-technology/wiki/How-to-use-the-keyboard-effectively%3F)
+
 ***
 ***
 
