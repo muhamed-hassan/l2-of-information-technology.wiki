@@ -1,3 +1,1 @@
-What is the [shutdown-mode](https://en.wikipedia.org/wiki/Shutdown_(computing))?
-
-What is the [sleep-mode](https://en.wikipedia.org/wiki/Sleep_mode)?
+[Shutdown mode](https://en.wikipedia.org/wiki/Shutdown_(computing)) turns your computer completely off, requiring a full boot-up process to restart and consuming almost no power. In contrast, [sleep mode](https://en.wikipedia.org/wiki/Sleep_mode) puts the computer into a low-power state, saving your work to RAM for a near-instant resume but still consuming a small amount of power to maintain the session.
