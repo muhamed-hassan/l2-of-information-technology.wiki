@@ -117,6 +117,8 @@
 
 ### [What is the difference between shutdown‐mode and sleep‐mode?](https://github.com/muhamed-hassan/l2-of-information-technology/wiki/What-is-the-difference-between-shutdown%E2%80%90mode-and-sleep%E2%80%90mode%3F)
 
+### [How to restart your computer?](https://github.com/muhamed-hassan/l2-of-information-technology/wiki/How-to-restart-your-computer%3F)
+
 ***
 ***
 
