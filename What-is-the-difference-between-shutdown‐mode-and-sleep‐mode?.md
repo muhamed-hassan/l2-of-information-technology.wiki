@@ -4,7 +4,7 @@
 
 ![windows-key](https://github.com/user-attachments/assets/efb73189-9476-48c6-b65e-1de2ca49b04a)
 
-Press on windows-key **`->`** press on shutdown-menu **`->`** you'll get a menu to choose from (Sleep, Shutdown, or restart)
+Press on windows-key to open the start-menu **`->`** press on shutdown-menu **`->`** you'll get a menu to choose from (Sleep, Shutdown, or restart)
 
 ***
 
