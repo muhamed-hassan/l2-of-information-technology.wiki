@@ -119,6 +119,8 @@
 
 ### [How to restart your computer?](https://github.com/muhamed-hassan/l2-of-information-technology/wiki/How-to-restart-your-computer%3F)
 
+### [What is password complexity?](https://github.com/muhamed-hassan/l2-of-information-technology/wiki/What-is-password-complexity%3F)
+
 ***
 ***
 
