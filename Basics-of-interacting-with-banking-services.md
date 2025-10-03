@@ -8,6 +8,8 @@
 
 * Deposit to your bank account
 
+* Transfer money from your bank account to another bank account (individual or organization)
+
 * Ask about the usage of internet banking whether from the website or the mobile-app
 
 ***
