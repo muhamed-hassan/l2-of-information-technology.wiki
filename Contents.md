@@ -121,6 +121,8 @@
 
 ### [What is password complexity?](https://github.com/muhamed-hassan/l2-of-information-technology/wiki/What-is-password-complexity%3F)
 
+### What is [file](https://en.wikipedia.org/wiki/Computer_file), [file name](https://en.wikipedia.org/wiki/Filename) and [file extension](https://en.wikipedia.org/wiki/Filename_extension)?
+
 ***
 ***
 
