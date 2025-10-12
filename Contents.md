@@ -25,7 +25,7 @@
 
 ### [How to use chrome browser?](https://github.com/muhamed-hassan/l2-of-information-technology/wiki/How-to-use-chrome-browser)
 
-### [What is Google Search engine](https://github.com/muhamed-hassan/l2-of-information-technology/wiki/What-is-Google-Search-engine)
+### [What is Google Search engine?](https://github.com/muhamed-hassan/l2-of-information-technology/wiki/What-is-Google-Search-engine)
 
 ### [Working with e-mails using Gmail](https://github.com/muhamed-hassan/l2-of-information-technology/wiki/Working-with-e%E2%80%90mails-using-Gmail)
   - [What is an e-mail?](https://en.wikipedia.org/wiki/Email)
