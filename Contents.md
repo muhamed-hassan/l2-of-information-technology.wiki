@@ -127,6 +127,8 @@
 
 ### What is [file](https://en.wikipedia.org/wiki/Computer_file), [file name](https://en.wikipedia.org/wiki/Filename) and [file extension](https://en.wikipedia.org/wiki/Filename_extension)?
 
+### [Download](https://en.wikipedia.org/wiki/Download) term vs. [Upload](https://en.wikipedia.org/wiki/Upload) term
+
 ***
 ***
 
