@@ -129,6 +129,8 @@
 
 ### [Download](https://en.wikipedia.org/wiki/Download) term vs. [Upload](https://en.wikipedia.org/wiki/Upload) term
 
+### [How to destroy unwanted sensitive information safely?](https://github.com/muhamed-hassan/l2-of-information-technology/wiki/How-to-destroy-unwanted-sensitive-information-safely%3F)
+
 ***
 ***
 
