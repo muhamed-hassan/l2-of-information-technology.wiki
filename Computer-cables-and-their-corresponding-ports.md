@@ -60,7 +60,7 @@
 
 ***
 
-# Wireless USB adapter:
+# Internet connection via a wireless USB adapter:
 
 ![NPMER-MU6H_1024x1024](https://github.com/user-attachments/assets/8fea61a6-bf1e-4368-a0f2-2d44f75a2f13)
 
