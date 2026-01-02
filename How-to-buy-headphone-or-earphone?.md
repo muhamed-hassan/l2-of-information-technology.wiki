@@ -16,3 +16,5 @@ Just plug [the headphone or the earphone](https://en.wikipedia.org/wiki/Headphon
 # Earphone:
 
 ![s-l1600-webp](https://github.com/user-attachments/assets/9bd4be39-8b21-4490-9c12-20e20ecfa9fb)
+
+![1_c85eb0cc-38bf-4b5b-9db8-2383e9d45f44](https://github.com/user-attachments/assets/d7954d6f-ce93-447c-8877-4f879506ec41)
