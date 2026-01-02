@@ -22,5 +22,3 @@ You might want to ask about a [laptop backpack](https://github.com/muhamed-hassa
 ![61zRDADh+YS _AC_SL1500_](https://github.com/user-attachments/assets/95a354e5-5825-4555-ab8d-00a7182262f1)
 
 ![91-bhKAgxiL _AC_SL1500_](https://github.com/user-attachments/assets/5c2403ee-102b-49b6-8d1a-fe1c3afa38dc)
-
-![s-l1600-webp](https://github.com/user-attachments/assets/9bd4be39-8b21-4490-9c12-20e20ecfa9fb)
