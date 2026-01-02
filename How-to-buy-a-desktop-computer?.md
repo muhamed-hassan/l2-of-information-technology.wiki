@@ -19,6 +19,12 @@ Then ask him/her on getting a wired-usb keyboard, wired-usb mouse, mousepad, mon
 
 ***
 
+![desktop-optiplex-7020-sff-black-gallery-1](https://github.com/user-attachments/assets/be96699e-3cd7-4245-9b77-2d73e292585c)
+
+![desktop-optiplex-7020-sff-black-gallery-3](https://github.com/user-attachments/assets/89094019-5bb8-4c90-84aa-b41b683b2285)
+
+***
+
 ### Life Wisdom:
 
 Use your fucken resources like CASH wisely 🧠, DON'T mentally block yourself if you didn't buy the max of all things in the market. It's not a fucken magical show son/daughter.
