@@ -107,6 +107,7 @@
     - [Tablet](https://github.com/muhamed-hassan/l2-of-information-technology/wiki/Why-you-might-need-to-buy-a-tablet%3F)
   - [Mouse](https://github.com/muhamed-hassan/l2-of-information-technology/wiki/How-to-buy-a-mouse%3F)
   - [Keyboard](https://github.com/muhamed-hassan/l2-of-information-technology/wiki/How-to-buy-a-keyboard%3F)
+  - [Monitor](https://github.com/muhamed-hassan/l2-of-information-technology/wiki/How-to-buy-a-monitor%3F)
   - [Printer](https://github.com/muhamed-hassan/l2-of-information-technology/wiki/Using-printers-in-action)
   - [USB flash drive](https://github.com/muhamed-hassan/l2-of-information-technology/wiki/USB-flash-drive)
   - [Router](https://github.com/muhamed-hassan/l2-of-information-technology/wiki/Suggested-routers-for-home)
