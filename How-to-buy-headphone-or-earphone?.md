@@ -9,6 +9,8 @@ Just plug [the headphone or the earphone](https://en.wikipedia.org/wiki/Headphon
 
 ![64c333b015580049b212b5e6-logitech-wired-usb-headset-stereo](https://github.com/user-attachments/assets/fcbe1dbb-740b-433c-95ba-31fd4b5bc8ea)
 
+![61cPV523oGL _AC_SL1500_](https://github.com/user-attachments/assets/dff17ff3-01f9-4eb6-8034-838be11b0555)
+
 ***
 
 # Earphone:
