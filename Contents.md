@@ -58,7 +58,7 @@
   - [Case](https://github.com/muhamed-hassan/l2-of-information-technology/wiki/Computer-cables-and-their-corresponding-ports#case)
   - [Monitor](https://github.com/muhamed-hassan/l2-of-information-technology/wiki/Computer-cables-and-their-corresponding-ports#monitor)
   - [USB based devices that can be plugged into the computer](https://github.com/muhamed-hassan/l2-of-information-technology/wiki/Computer-cables-and-their-corresponding-ports#usb-based-devices-that-can-be-plugged-into-the-computer)
-  - [Wired internet connection](https://github.com/muhamed-hassan/l2-of-information-technology/wiki/Computer-cables-and-their-corresponding-ports#internet-connection-via-a-wired-ethernet-cable) vs. [wireless internet connection](https://github.com/muhamed-hassan/l2-of-information-technology/wiki/Computer-cables-and-their-corresponding-ports#internet-connection-via-a-wireless-usb-adapter)
+  - [Wired internet connection](https://github.com/muhamed-hassan/l2-of-information-technology/wiki/Computer-cables-and-their-corresponding-ports#internet-connection-via-a-wired-ethernet-cable)
   
 ### [What is a digital pen?](https://github.com/muhamed-hassan/l2-of-information-technology/wiki/Digital-pen)
 
@@ -134,6 +134,8 @@
 ### [Download](https://en.wikipedia.org/wiki/Download) term vs. [Upload](https://en.wikipedia.org/wiki/Upload) term
 
 ### [How to destroy unwanted sensitive information safely?](https://github.com/muhamed-hassan/l2-of-information-technology/wiki/How-to-destroy-unwanted-sensitive-information-safely%3F)
+
+### [Home internet setup](https://github.com/muhamed-hassan/l2-of-information-technology/wiki/Home-internet-setup)
 
 ***
 ***
