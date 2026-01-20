@@ -2,6 +2,8 @@ You need to have an official [SIM-card](https://en.wikipedia.org/wiki/SIM_card) 
 
 If you have time, then you can visit its official website to check their mobile-app to be able to manage the SIM-card a bit till it becomes fully mature in the future. At least give it a shot.
 
+It's recommended to choose a **`prepaid plan`** when buying a SIM-card.
+
 You might need to buy a cover for your mobile later, if it's not already included.
 
 [How to Install a SIM Card in an Android phone 📱?](https://www.wikihow.com/Install-a-SIM-Card-in-an-Android)
