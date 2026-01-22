@@ -100,7 +100,7 @@ You can use [google maps 🗺](https://en.wikipedia.org/wiki/Google_Maps) via yo
 
 ***
 
-Samples of modern [bridges](https://github.com/muhamed-hassan/l2-of-information-technology/wiki/bridges), [roads](https://github.com/muhamed-hassan/l2-of-information-technology/wiki/roads), 
+Samples of modern [bridges](https://github.com/muhamed-hassan/l2-of-information-technology/wiki/bridges) and [roads](https://github.com/muhamed-hassan/l2-of-information-technology/wiki/roads).
 
 ***
 ***
