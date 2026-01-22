@@ -44,7 +44,7 @@ It's recommended to put your mobile in **`silent-mode`** to avoid distraction du
 
 ### [Public Transport](https://en.wikipedia.org/wiki/Public_transport)
 
-* [Public Transport Tutorials](https://www.wikihow.com/Category:Public-Transport)
+### [Public Transport Tutorials](https://www.wikihow.com/Category:Public-Transport)
 
 ![emerging-europe-Prague-Red-Tram-Detail-Czech](https://github.com/muhamed-hassan/self-care/assets/17825804/b10910ec-bc17-465e-8e95-80e48f7c29b5)
 
@@ -93,8 +93,14 @@ You can use [google maps 🗺](https://en.wikipedia.org/wiki/Google_Maps) via yo
 ### Transportation types:
 
 * Bus
+
 * Subway
+
 * Tram
+
+***
+
+Samples of modern [bridges](https://github.com/muhamed-hassan/l2-of-information-technology/wiki/bridges), 
 
 ***
 ***
