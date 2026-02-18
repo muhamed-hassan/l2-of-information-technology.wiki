@@ -27,6 +27,10 @@ Ask the `sales-person` about what you need as it'll be mentioned in the next les
 ***
 ***
 
+![images_PC System](https://github.com/user-attachments/assets/d4a5f234-326a-44e2-ae6b-91b46b0995d8)
+
+![img-9871](https://github.com/user-attachments/assets/2d91a7a1-49b8-4f89-9521-3e0f5b8b17ae)
+
 ![DELL-MALL-FEATURED](https://github.com/user-attachments/assets/a72b0624-40c0-488b-b051-22292e88757a)
 
 ![23b4fcb6485ba4f05e3dff7e984bb29](https://github.com/user-attachments/assets/dbdca8b9-4667-40c5-b6bd-42833d6419c2)
