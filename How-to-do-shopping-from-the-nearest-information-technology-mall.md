@@ -27,7 +27,7 @@ Ask the `sales-person` about what you need as it'll be mentioned in the next les
 ***
 ***
 
-![Laptops_in_store_20170514](https://github.com/user-attachments/assets/c07cc198-bacf-409e-b53c-86f52cafce9d)
+![DELL-MALL-FEATURED](https://github.com/user-attachments/assets/a72b0624-40c0-488b-b051-22292e88757a)
 
 ![23b4fcb6485ba4f05e3dff7e984bb29](https://github.com/user-attachments/assets/dbdca8b9-4667-40c5-b6bd-42833d6419c2)
 
