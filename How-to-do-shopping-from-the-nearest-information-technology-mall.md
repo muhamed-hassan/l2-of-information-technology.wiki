@@ -39,3 +39,6 @@ Ask the `sales-person` about what you need as it'll be mentioned in the next les
 
 ![Electronics-Shop](https://github.com/user-attachments/assets/8f42058d-e2b1-40de-9442-0c7d99a81fd0)
 
+![Samsung-Experience-Store-USA-1200x675](https://github.com/user-attachments/assets/7a83661b-619f-4256-9bfa-ca6cfb079253)
+
+![Samsung-Experience-Store-Frisco-TX-1-scaled](https://github.com/user-attachments/assets/ce2559d3-c100-4f0b-bc8a-14b2323c98ce)
