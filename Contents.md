@@ -96,6 +96,9 @@
   - [Basics of interacting with banking services](https://github.com/muhamed-hassan/l2-of-information-technology/wiki/Basics-of-interacting-with-banking-services)
   - [How to use ATM](https://github.com/muhamed-hassan/l2-of-information-technology/wiki/How-to-use-ATM)
   - [Online payment using your bank card information](https://github.com/muhamed-hassan/l2-of-information-technology/wiki/Online-payment-using-your-bank-card-information)
+  - Sample of banking applications
+    - [Web-view 🖥️](https://github.com/muhamed-hassan/l2-of-information-technology/wiki/Web%E2%80%90view-of-banking-applications)
+    - [Mobile-view 📱](https://github.com/muhamed-hassan/l2-of-information-technology/wiki/Mobile%E2%80%90view-of-banking-applications)
 
 ### [How to buy a landline phone ☎️](https://github.com/muhamed-hassan/l2-of-information-technology/wiki/How-to-buy-a-landline-phone%3F)
 
