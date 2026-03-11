@@ -13,3 +13,7 @@ Near-Field Communication (NFC) is a short-range wireless technology allowing dev
 ![is-nfc-safe](https://github.com/user-attachments/assets/7f93e900-61ce-4922-a7da-765a25ed8d72)
 
 ***
+
+![QztlVTN](https://github.com/user-attachments/assets/7000a331-0778-4192-b8b7-e5c602bfef7e)
+
+
