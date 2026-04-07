@@ -144,6 +144,8 @@
 
 ### [What is NFC?](https://github.com/muhamed-hassan/l2-of-information-technology/wiki/NFC)
 
+### [Cleaning screens safely](https://github.com/muhamed-hassan/l2-of-information-technology/wiki/Cleaning-screens-safely)
+
 ***
 ***
 
