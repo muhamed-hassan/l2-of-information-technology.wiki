@@ -1,14 +1,10 @@
-![google-map-icon-free-vector](https://github.com/user-attachments/assets/99a4149e-cee3-4238-a6b0-b32a7630659d)
-
-***
-
 Know how to write an [address](https://en.wikipedia.org/wiki/Address) properly.
 
 ***
 
-You can find a place by writing its address using [google maps 🗺](https://en.wikipedia.org/wiki/Google_Maps) application which can be found in any [cell-phone 📱](https://en.wikipedia.org/wiki/Google_Maps_Navigation) or using your [web-browser](https://en.wikipedia.org/wiki/Google_Chrome) 💻.
+# [What is google-maps navigation system?](https://github.com/muhamed-hassan/l2-of-information-technology/wiki/What-is-google%E2%80%90maps-navigation-system%3F)
 
-This application is activated via 2 options:
+This mobile 📱 application is activated via 2 options:
 
 * [Turning on mobile-data](https://www.wikihow.tech/Turn-on-Mobile-Data-on-Android)
 
