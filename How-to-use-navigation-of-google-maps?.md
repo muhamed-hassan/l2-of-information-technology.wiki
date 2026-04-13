@@ -2,17 +2,7 @@ Know how to write an [address](https://en.wikipedia.org/wiki/Address) properly.
 
 ***
 
-# [What is google-maps navigation system?](https://github.com/muhamed-hassan/l2-of-information-technology/wiki/What-is-google%E2%80%90maps-navigation-system%3F)
-
-This mobile 📱 application is activated via 2 options:
-
-* [Turning on mobile-data](https://www.wikihow.tech/Turn-on-Mobile-Data-on-Android)
-
-* [Turning on gps-location](https://www.wikihow.tech/Turn-on-GPS-on-Android)
-
-Then you can walk according to your [live-location](https://en.wikipedia.org/wiki/Real-time_locating_system) on the [map 🗺](https://en.wikipedia.org/wiki/Map) till you reach your destination ✅.
-
-It's recommended to put your mobile in **`silent-mode`** to avoid distraction during the trip.
+[What is google-maps navigation system?](https://github.com/muhamed-hassan/l2-of-information-technology/wiki/What-is-google%E2%80%90maps-navigation-system%3F)
 
 ***
 
@@ -28,7 +18,7 @@ It's recommended to put your mobile in **`silent-mode`** to avoid distraction du
 
 ***
 
-### Examples:
+# Examples:
 
 ![Screenshot 2024-09-08 150946](https://github.com/user-attachments/assets/98a6d555-9b38-4c6b-b37b-453be05586cf)
 
@@ -67,6 +57,16 @@ It's recommended to put your mobile in **`silent-mode`** to avoid distraction du
 
 # Activating [mobile-data](https://github.com/muhamed-hassan/green-telecom-interface/wiki/How-the-fucken-service-shall-work#cellular-line-issue) with your live location:
 
+### This mobile 📱 application is activated via 2 options:
+
+1. Turning on mobile-data
+
+2. Turning on gps-location
+
+Then you can walk according to your [live-location](https://en.wikipedia.org/wiki/Real-time_locating_system) on the [map 🗺](https://en.wikipedia.org/wiki/Map) till you reach your destination ✅.
+
+It's recommended to put your mobile in **`silent-mode`** to avoid distraction during the trip.
+
 ![Screenshot_20230720_182253_One UI Home](https://github.com/muhamed-hassan/self-care/assets/17825804/b1b404ce-0c5a-414d-a256-5c2acbd24d7f)
 
 ![Screenshot_20230724_173403_One UI Home](https://github.com/muhamed-hassan/self-care/assets/17825804/d2fc2c17-89d9-4067-8b03-3d94a94f4e2c)
@@ -74,8 +74,6 @@ It's recommended to put your mobile in **`silent-mode`** to avoid distraction du
 ![NextPit_GPS_Google_Maps](https://user-images.githubusercontent.com/17825804/226162863-4a1fae89-f6a1-4620-9332-f829c915a9a2.jpg)
 
 ![l-intro-1659476605](https://user-images.githubusercontent.com/17825804/226162869-8eb2f8a0-4706-446a-9733-6af57f07dad6.jpg)
-
-![IMG_8340](https://user-images.githubusercontent.com/17825804/226162661-18f09c01-603b-450b-b80a-a5ca6a1b3a45.jpg)
 
 ***
 ***
