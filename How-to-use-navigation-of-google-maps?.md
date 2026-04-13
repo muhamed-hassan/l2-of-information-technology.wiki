@@ -18,7 +18,7 @@ Know how to write an [address](https://en.wikipedia.org/wiki/Address) properly.
 
 ***
 
-# Examples:
+# Examples with web-view 💻 to get the navigation plan from your home:
 
 ![Screenshot 2024-09-08 150946](https://github.com/user-attachments/assets/98a6d555-9b38-4c6b-b37b-453be05586cf)
 
