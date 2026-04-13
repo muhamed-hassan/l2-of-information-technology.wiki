@@ -84,7 +84,7 @@
 
 ### [How to speed up the Windows‐OS startup?](https://github.com/muhamed-hassan/l2-of-information-technology/wiki/How-to-speed-up-the-Windows%E2%80%90OS-startup%3F)
 
-### [How to use navigation from cell phone](https://github.com/muhamed-hassan/l2-of-information-technology/wiki/How-to-use-navigation-from-cell-phone)
+### [How to use navigation of google maps?](https://github.com/muhamed-hassan/l2-of-information-technology/wiki/How-to-use-navigation-of-google-maps%3F)
 
 ### [Free office applications from Google](https://github.com/muhamed-hassan/l2-of-information-technology/wiki/Free-office-applications-from-Google)
 
