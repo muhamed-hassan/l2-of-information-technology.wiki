@@ -20,7 +20,9 @@ Know how to write an [address](https://en.wikipedia.org/wiki/Address) properly.
 
 # Examples with web-view 💻 to get the navigation plan from your home:
 
-![imagexxx](https://github.com/user-attachments/assets/beb1ff29-5a0f-4889-9a30-bb2667b5fcd4)
+![1](https://github.com/user-attachments/assets/0b745006-c4e7-40b8-846b-ca5272bcdc66)
+
+![2](https://github.com/user-attachments/assets/6fc2ea53-cbe9-4c8d-928f-66954b412e9b)
 
 ![Screenshot 2024-09-08 150946](https://github.com/user-attachments/assets/98a6d555-9b38-4c6b-b37b-453be05586cf)
 
