@@ -109,6 +109,8 @@ Samples of modern [bridges](https://github.com/muhamed-hassan/l2-of-information-
 
 A [vehicle](https://en.wikipedia.org/wiki/Vehicle) could be a car, motor-cycle, ...
 
+You can find them maintain their vehicles at illegal workshops ❌ that are operated by illegal labor as children ❌ and uneducated thugs ❌, because they're not able to maintain it at legal ones as petrol stations ✅ 💯 or maintenance stations ✅ 💯 of a certain vehicle manufacturer as Mercedes-Benz, because of their illegal money ❌.
+
 [Petroleum products](https://en.wikipedia.org/wiki/Petroleum_product) SHOULD NOT ❌ be sold to citizens directly, however they benefit from them as a service as public transportation ✅ 💯 and work transportation ✅ 💯 (part of legal employee package). It is a **`corruption-case`** made via **private-sector** per country. Hence the interface of selling those products as [petrol station](https://en.wikipedia.org/wiki/Filling_station)s SHOULD NOT ❌ exist.
 
 **`Work transportation`** SHOULD NOT be deducted from the salary. It's considered a [benefit](https://en.wikipedia.org/wiki/Employee_benefits) not an optional service that you can pick it up to be deducted from the salary later.
