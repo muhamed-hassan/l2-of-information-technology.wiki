@@ -114,3 +114,21 @@ You can find them maintain their vehicles at illegal workshops ❌ that are oper
 [Petroleum products](https://en.wikipedia.org/wiki/Petroleum_product) SHOULD NOT ❌ be sold to citizens directly, however they benefit from them as a service as public transportation ✅ 💯 and work transportation ✅ 💯 (part of legal employee package). It is a **`corruption-case`** made via **private-sector** per country. Hence the interface of selling those products as [petrol station](https://en.wikipedia.org/wiki/Filling_station)s SHOULD NOT ❌ exist.
 
 **`Work transportation`** SHOULD NOT be deducted from the salary. It's considered a [benefit](https://en.wikipedia.org/wiki/Employee_benefits) not an optional service that you can pick it up to be deducted from the salary later.
+
+***
+
+# The proper way of crossing roads ✅ 🌍:
+
+![image](https://github.com/user-attachments/assets/9f082e40-61e0-439e-a713-c15f44472210)
+
+![Screenshot](https://github.com/user-attachments/assets/1b68dfd7-91e5-4c8a-ac62-dbdf4000f6d1)
+
+![traffic](https://github.com/user-attachments/assets/358afabf-6889-49d4-b1c5-4e3360086016)
+
+![ddddd](https://github.com/user-attachments/assets/f7f6c359-671d-4e0d-a420-cce32f2e4831)
+
+![Broadway](https://github.com/user-attachments/assets/2da05040-8286-4cf3-9c7d-f4c00584c999)
+
+![D1010B55](https://github.com/user-attachments/assets/83e32fa1-d166-43f1-82f0-cb7dba7265f4)
+
+![EasthamptonHybrid](https://github.com/user-attachments/assets/3a68bbd9-5d9c-4284-8b1f-b130d2c6ff67)
